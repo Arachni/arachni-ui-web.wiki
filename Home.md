@@ -2,7 +2,14 @@ Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interfa
 
 Each section of the web interface is documented individually:
 
-## Home
+## [[Home | Dashboard]]
 
-## Scans
+## [[Scans]]
 
+## [[Profiles]]
+
+## [[Dispatchers]]
+
+## [[Users]]
+
+## [[Settings]]
