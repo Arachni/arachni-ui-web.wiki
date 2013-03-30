@@ -10,4 +10,4 @@ Each point on the chart represents a scan (X axis) and the amount of issues that
 
 ## Notifications
 
-Notifications list actions taken against items which convern you (by either being owned by you or shared with you).
+Notifications list actions taken against items which concern you (by either being owned by you or shared with you).
