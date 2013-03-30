@@ -21,12 +21,23 @@ review finished ones. It also lets you share scans with other users and groups.
 Groups allow you to organize scans into bundles and share them with others.
 It is basically a way to easily associate multiple users with multiple scans.
 
-### [[Issues]]
-
 ## [[Profiles]]
+
+Allows you to create, manage and share scan configuration profiles.
 
 ## [[Dispatchers]]
 
+Dispatchers are remote agents which provide you with scanner Instances, those Instances
+are the entities which actually perform the scans.
+
+This page allows you to overview and manage those agents.
+
 ## [[Users]]
 
+Allows you to see your fellow users and even manage them, provided you've got the required
+permissions.
+
 ## [[Settings]]
+
+Allows you to tweak the available options of the interface, mainly enforcing
+restrictions on what/how scans can be performed.
