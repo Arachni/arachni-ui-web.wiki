@@ -58,26 +58,26 @@ Like Scans, Groups are divided in 3 categories:
 * **Shared**
 * **Other's**
 
-### Filtering
+### <a id='Groups-Filtering' href='#Groups-Filtering'>Filtering</a>
 
 [![Selected scan group](/images/scan_index_group_show.png)](/images/scan_index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
 
-## Scan details
+## <a id='Scan-details' href='#Scan-details'>Scan details</a>
 
-### Views
+### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
 
 The view of the scan details/monitoring page can be adjusted (to a small extent) to show you the
 info you feel more comfortable with.
 
-#### Default
+#### <a id='Scan-details-Views-Default' href='#Scan-details-Views-Default'>Default</a>
 
 [![Scan details](/images/scan_show.png)](/images/scan_show.png)
 
 The default view consists of the progress bar, some controls, scan statistics and the issues table.
 
-#### With comments
+#### <a id='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
 
 [![Scan details](/images/scan_show_comments.png)](/images/scan_show_comments.png)
 
@@ -86,7 +86,7 @@ Users can comment on scans which are accessible to them.
 However, comments are hidden by default and to change their visibility status you will need to
 use the relevant controls on the sidebar on the left.
 
-#### With charts
+#### <a id='Scan-details-Views-Default-With-charts' href='#Scan-details-Views-Default-With-charts'>With charts</a>
 
 [![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
 
@@ -94,7 +94,7 @@ Everybody likes charts but they take too much space away from data which are muc
 useful, thus, if you want to see some relatively pretty charts you will have to alter their
 visibility status (as with the comments above) using the controls on the left.
 
-### Issues
+### <a id='Scan-details-Issues' href='#Scan-details-Issues'>Issues</a>
 
 [![Scan details](/images/scan_show_issues.png)](/images/scan_show_issues.png)
 
@@ -117,25 +117,25 @@ review status of the issues it lists. As usual, the categories are presented as 
 * **Awaiting review** -- Issues which don't belong to any of the above categories
   (except for **All**).
 
-### Issue details
+### <a id='Scan-details-Issues-Issue-details' href='#Scan-details-Issues-Issue-details'>Issue details</a>
 
 Issues can be overviewed, discussed, reviewed and have their history inspected; because of that, the
 issue display page is split into sections:
 
-#### Technical details
+#### <a id='Scan-details-Issues-Issue-details-Technical-details' href='#Scan-details-Issues-Issue-details-Technical-details'>Technical details</a>
 
 This section shows exactly what its title suggests.
 
 [![Issue details](/images/issue_show_technical_details_1.png)](/images/issue_show_technical_details_1.png)
 [![Issue details](/images/issue_show_technical_details_2.png)](/images/issue_show_technical_details_2.png)
 
-#### Discussion
+#### <a id='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
 
 Like Scans, Issues can be discussed by allowing users to comment on them.
 
 [![Issue details](/images/issue_show_discussion.png)](/images/issue_show_discussion.png)
 
-#### Verification
+#### <a id='Scan-details-Issues-Issue-details-Verification' href='#Scan-details-Issues-Issue-details-Verification'>Verification</a>
 
 This section shows the manual verification steps one followed to prove that the issue indeed exists.
 
@@ -143,7 +143,7 @@ _Only appears when the issue has been reviewed accordingly._
 
 [![Issue details](/images/issue_show_verification.png)](/images/issue_show_verification.png)
 
-#### Remediation
+#### <a id='Scan-details-Issues-Issue-details-Remediation' href='#Scan-details-Issues-Issue-details-Remediation'>Remediation</a>
 
 This section shows the steps one should follow to fix the issue.
 
@@ -151,7 +151,7 @@ _Only appears when the issue has been reviewed accordingly._
 
 [![Issue details](/images/issue_show_remediation.png)](/images/issue_show_remediation.png)
 
-#### Review
+#### <a id='Scan-details-Issues-Issue-details-Review' href='#Scan-details-Issues-Issue-details-Review'>Review</a>
 
 Allows for some basic review options like marking an issue as fixed, false positive, verified etc.
 
@@ -159,7 +159,7 @@ _This review status will be reflected in the Scan's issues table._
 
 [![Issue details](/images/issue_show_review.png)](/images/issue_show_review.png)
 
-#### Timeline
+#### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
 
 Lists changes to the Issue's review status.
 
