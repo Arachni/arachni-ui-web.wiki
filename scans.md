@@ -87,5 +87,18 @@ information about them.
 For more details you'll have to click on an issue's name, for a brief description you can
 click on a table row and the rao will expand revealing the issue's description.
 
+To make issue reviews easier, the issues table is separated into categories based on the
+review status of the issues it lists. As usual, the categories are presented as tabs:
+
+* **All** -- All issues.
+* **Fixed** -- Issues which have been marked as fixed (by either a user or a scan revision,
+  more on scan revisions later).
+* **Verified** -- Issues which have been explicitly marked as legit by a user.
+* **Pending verification** -- Issues which have been marked as requiring manual verification
+  (either by a user or the scanner)..
+* **False positives** -- Issues which have been marked as false positives by a user.
+* **Awaiting review** -- Issues which don't belong to any of the above categories
+  (except for **All**).
+
 ### Isue details
 
