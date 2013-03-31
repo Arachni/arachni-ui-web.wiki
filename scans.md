@@ -70,6 +70,9 @@ Selecting a group filters which scans appear on the tables.
 
 ## <a id='New-scan' href='#New-scan'>New scan</a>
 
+Only a minimal amount of information is required to start a new scan, just the taret URL
+is sufficient as the defaults settings are the most sensible and recomended.
+
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
 
 ## <a id='Scan-details' href='#Scan-details'>Scan details</a>
