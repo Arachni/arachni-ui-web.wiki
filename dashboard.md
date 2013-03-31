@@ -14,6 +14,9 @@ scan logged (Y axis).
 The Notifications section list actions taken against items which concern you by either being
 owned by you or shared with you.
 
+Unread notifications are highlighted in pale blue and a widget appears on the top right
+corner of the navigation bar.
+
 ## Activities
 
 The Activities list shows your own actions. Users with which youv've shared the
