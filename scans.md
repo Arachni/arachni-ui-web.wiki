@@ -25,7 +25,7 @@ The scan tables are categorized in tabs:
 
 ## Groups
 
-[[scan_index_groups.png|align=left]]
+[![Scan groups](/images/scan_index_groups.png)](/images/scan_index_groups.png)
 
 Groups serve as scan containers which can be shared with other users thus allowing you
 to organize and collaborate on scans with ease. Scans and Users can belong to multiple
