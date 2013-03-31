@@ -20,6 +20,11 @@
               * [Automatic](#Scan-details-Issues-Issue-details-Review-Automatic)
           * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
 * [Revisions](#Revisions)
+  * [New](#Revisions-New)
+  * [Index](#Revisions-Index)
+  * [Details](#Revisions-Details)
+      * [Issues](#Revisions-Details-Issues)
+          * [Review](#Revisions-Details-Issues-Review) 
 
 ## <a id='New-scan' href='#New-scan'>New</a>
 
@@ -206,4 +211,8 @@ Lists changes to the Issue's review status.
 [![Issue details](/images/issue_show_timeline.png)](/images/issue_show_timeline.png)
 
 ## <a id='Revisions' href='#Revisions'>Revisions</a>
-
+### <a id='Revisions-New' href='#Revisions-New'>New</a>
+### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
+### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
+#### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
+##### <a id='Revisions-Details-Issues-Review' href='#Revisions-Details-Issues-Review'>Review</a>
