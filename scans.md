@@ -107,10 +107,16 @@ issue display page is split into sections:
 
 #### Technical details
 
+This section shows exactly what its title suggests.
+
 [![Issue details](/images/issue_show_technical_details_1.png)](/images/issue_show_technical_details_1.png)
 [![Issue details](/images/issue_show_technical_details_2.png)](/images/issue_show_technical_details_2.png)
 
 #### Discussion
+
+Like Scans, Issues can be discussed by allowing users to comment on them.
+
+[![Issue details](/images/issue_show_discussion.png)](/images/issue_discussion.png)
 
 #### Verification
 
