@@ -174,6 +174,18 @@ _This review status will be reflected in the Scan's issues table._
 
 ##### <a id='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
 
+When Arachni has reason to believe that an issue cannot be trusted, it will review it automatically
+as requiring manual verification and, if possible, will add a remark informing you as to why.
+
+Trust (or lack thereof) evaluation is usually performed by plugins which run a certain type
+of analysis, called meta-analysis, on the results of the scan.
+
+This means that once the scan finishes, the system will perform a high-level analysis on the
+issues it logged and cross-reference them with the web application's/server's behavior during
+the scan (the target's behavior is being constantly profiled on multiple data points).
+If something doesn't add up, the issues that are suspicious are flagged as untrusted to signify
+the need for human verification and closer examination.
+
 #### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
 
 Lists changes to the Issue's review status.
