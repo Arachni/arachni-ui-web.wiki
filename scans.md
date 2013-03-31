@@ -68,6 +68,10 @@ Like Scans, Groups are divided in 3 categories:
 
 Selecting a group filters which scans appear on the tables.
 
+## <a id='New-scan' href='#New-scan'>New scan</a>
+
+[![New scan](/images/scan_new.png)](/images/scan_new.png)
+
 ## <a id='Scan-details' href='#Scan-details'>Scan details</a>
 
 ### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
