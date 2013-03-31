@@ -20,5 +20,5 @@ interface.
 
 ## Activities
 
-The Activities list shows your own actions. Users with which youv've shared the
+The Activities list shows your own actions. Users with which you've shared the
 items appearing on that list will see these items in their Notifications.
