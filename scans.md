@@ -1,5 +1,17 @@
 # Scans
 
+* <a href="#Tables">Tables</a>
+* <a href="#Groups">Groups</a>
+  * <a href="#Groups-Filtering">Filtering</a>
+* <a href="#Scan-details">Scan details</a>
+  * <a href="#Scan-details-Views">Views</a>
+    * <a href="#Scan-details-Views-Default">Default</a>
+    * <a href="#Scan-details-Views-With-comments">With comments</a>
+    * <a href="#Scan-details-Views-Default-With-charts">With charts</a>
+  * <a href="#Scan-details-Issues">Issues</a>
+    * <a href="#Scan-details-Issues-Issue-details">Issue details</a>
+      * <a href="#Scan-details-Issues-Issue-details-Technical-details">Technical details</a>
+
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
 
 The index page of the scans section displays scans and groups which are available to you.
