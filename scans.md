@@ -1,5 +1,5 @@
 
-```html:Home.md```
+```markdown:Home.md```
 
 # Scans
 
