@@ -100,5 +100,22 @@ review status of the issues it lists. As usual, the categories are presented as 
 * **Awaiting review** -- Issues which don't belong to any of the above categories
   (except for **All**).
 
-### Isue details
+### Issue details
 
+Issues can be overviewed, discussed, reviewed and have their history inspected; because of that, the
+issue display page is split into sections:
+
+#### Technical details
+
+[![Issue details](/images/issue_show_technical_details_1.png)](/images/issue_show_technical_details_1.png)
+[![Issue details](/images/issue_show_technical_details_2.png)](/images/issue_show_technical_details_2.png)
+
+#### Verification
+
+#### Remediation
+
+#### Discussion
+
+#### Review
+
+#### Timeline
