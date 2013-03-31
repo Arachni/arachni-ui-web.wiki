@@ -74,12 +74,18 @@ use the relevant controls on the sidebar on the left.
 [![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
 
 Everybody likes charts but they take too much space away from data which are much more
-useful, thus, if you want to see some relatively pretty charts you will have to alter their visibility status
-(as with the comments above) using the controls on the left.
+useful, thus, if you want to see some relatively pretty charts you will have to alter their
+visibility status (as with the comments above) using the controls on the left.
 
 ### Issues
 
 [![Scan details](/images/scan_show_issues.png)](/images/scan_show_issues.png)
+
+The issues table shows you what issues the scan has found thus far, along with some basic
+information about them.
+
+For more details you'll have to click on an issue's name, for a brief description you can
+click on a table row and the rao will expand revealing the issue's description.
 
 ### Isue details
 
