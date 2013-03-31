@@ -1,5 +1,4 @@
-
-```:Home.md```
+[[_TOC_]]
 
 # Scans
 
