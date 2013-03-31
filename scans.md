@@ -1,3 +1,14 @@
 # Scans
 
 [![Scans](images/scans.png)](/images/scans.png)
+
+The index page of the scans section displays scans which are available to you.
+
+The scan tables are categories in tabs:
+
+* **Yours**: These are scans which you own (i.e. you have have started).
+* **Shared**: These are scans which are owned by someone else and their owner
+    decided to shared them with you.
+* **Other's**: This is a privilledged tab and is only visible to administrators.
+    It lists every scan running on the system which is not a member of the first
+    2 categories.
