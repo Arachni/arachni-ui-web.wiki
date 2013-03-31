@@ -1,10 +1,10 @@
 # Scans
 
+* [New](#New-scan)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
       * [Filtering](#Index-Groups-Filtering)
-* [New](#New-scan)
 * [Details](#Scan-details)
   * [Views](#Scan-details-Views)
       * [Default](#Scan-details-Views-Default)
@@ -18,6 +18,15 @@
           * [Remediation](#Scan-details-Issues-Issue-details-Remediation)
           * [Review](#Scan-details-Issues-Issue-details-Review)
           * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
+
+## <a id='New-scan' href='#New-scan'>New</a>
+
+Only a minimal amount of information is required to start a new scan, just the taret URL
+is sufficient as the defaults settings are the most sensible and recomended.
+
+[![New scan](/images/scan_new.png)](/images/scan_new.png)
+
+# <a id='Index' href='#Index'>Index</a>
 
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
 
@@ -68,14 +77,7 @@ Like Scans, Groups are divided in 3 categories:
 
 Selecting a group filters which scans appear on the tables.
 
-## <a id='New-scan' href='#New-scan'>New scan</a>
-
-Only a minimal amount of information is required to start a new scan, just the taret URL
-is sufficient as the defaults settings are the most sensible and recomended.
-
-[![New scan](/images/scan_new.png)](/images/scan_new.png)
-
-## <a id='Scan-details' href='#Scan-details'>Scan details</a>
+## <a id='Scan-details' href='#Scan-details'>Details</a>
 
 ### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
 
