@@ -6,6 +6,8 @@ The index page of the scans section displays scans and groups which are availabl
 
 ## Tables
 
+[![Scan tables](/images/scan_index_tables.png)](/images/scan_index_tables.png)
+
 The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
@@ -22,6 +24,12 @@ The scan tables are categorized in tabs:
     2 categories.
 
 ## Groups
+
+<div style="float: left">
+
+[![Scan groups](/images/scan_index_groups.png)](/images/scan_index_groups.png)
+
+</div>
 
 Groups serve as scan containers which can be shared with other users thus allowing you
 to organize and collaborate on scans with ease. Scans and Users can belong to multiple
