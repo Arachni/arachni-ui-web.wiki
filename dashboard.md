@@ -15,7 +15,8 @@ The Notifications section list actions taken against items which concern you by 
 owned by you or shared with you.
 
 Unread notifications are highlighted in pale blue and a widget appears on the top right
-corner of the navigation bar.
+corner of the navigation menu that allows you to briefly review them from any page of the
+interface.
 
 ## Activities
 
