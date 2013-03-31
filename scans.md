@@ -34,3 +34,9 @@ groups.
 You can treat them as projects (for keeping all scans for a specific website together),
 assignments (assigning users to monitor/review scans for a certain client) or just keeping
 things tidy and making filtering/management easier.
+
+Like Scans, Groups are divided in 3 categories:
+
+* **Yours**
+* **Shared**
+* **Other's**
