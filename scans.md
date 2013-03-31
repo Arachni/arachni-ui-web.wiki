@@ -186,6 +186,19 @@ the scan (the target's behavior is being constantly profiled on multiple data po
 If something doesn't add up, the issues that are suspicious are flagged as untrusted to signify
 the need for human verification and closer examination.
 
+While the scan is still running untrusted issues will appear to be legitimate:
+[![Issue automatic review](/images/issue_show_review_automatic.png)](/images/issue_show_review_automatic.png)
+
+This is because the system cannot have the _full-picture_ until the scan finishes.
+However, once the scan completes the meta-analysis takes place and flags untrusted issues appropriately:
+[![Issue automatic review](/images/issue_show_review_automatic2.png)](/images/issue_show_review_automatic2.png)
+[![Issue automatic review](/images/issue_show_review_automatic3.png)](/images/issue_show_review_automatic3.png)
+
+The untrusted issue is shown to be _pending verification_ because, as its remark says:
+
+> This issue was discovered using a timing-attack but the audited page was exhibiting unusually high response times to begin with. This could be an indication that the logged issue is a false positive.
+
+
 #### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
 
 Lists changes to the Issue's review status.
