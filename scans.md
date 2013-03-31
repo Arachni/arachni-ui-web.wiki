@@ -1,6 +1,7 @@
 # Scans
 
 * [New](#New-scan)
+  * [Advanced options](#New-scan-Advanced-options)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -32,6 +33,8 @@ Only a minimal amount of information is required to start a new scan, just the t
 is sufficient as the defaults settings are the most sensible and recomended.
 
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
+
+### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
 
 ## <a id='Index' href='#Index'>Index</a>
 
