@@ -1,7 +1,6 @@
 # Scans
 
 * [New](#New-scan)
-  * [Revision](#New-scan-Revision)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -19,6 +18,7 @@
           * [Remediation](#Scan-details-Issues-Issue-details-Remediation)
           * [Review](#Scan-details-Issues-Issue-details-Review)
           * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
+* [Revisions](#Revisions)
 
 ## <a id='New-scan' href='#New-scan'>New</a>
 
@@ -178,3 +178,6 @@ _This review status will be reflected in the Scan's issues table._
 Lists changes to the Issue's review status.
 
 [![Issue details](/images/issue_show_timeline.png)](/images/issue_show_timeline.png)
+
+## <a id='Revisions' href='#Revisions'>Revisions</a>
+
