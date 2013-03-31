@@ -49,14 +49,33 @@ Selecting a group filters which scans appear on the tables.
 
 ## Scan details
 
-**Default view:**
+### Views
+
+The view of the scan details/monitoring page can be adjusted (to a small extent) to show you the
+info you feel more comfortable with.
+
+#### Default
+
 [![Scan details](/images/scan_show.png)](/images/scan_show.png)
 
-**Showing comments:**
+The default view consists of the progress bar, some controls, scan statistics and the issues table.
+
+#### With comments
+
 [![Scan details](/images/scan_show_comments.png)](/images/scan_show_comments.png)
 
-**Showing charts:**
+Users can comment on scans which are accessible to them.
+
+However, comments are hidden by default and to change their visibility status you will need to
+use the relevant controls on the sidebar on the left.
+
+#### With charts
+
 [![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
+
+Everybody likes charts but they take too much space away from data which are much more
+useful, thus, if you want to see some relatively pretty charts you will have to alter their visibility status
+(as with the comments above) using the controls on the left.
 
 ### Issues
 
