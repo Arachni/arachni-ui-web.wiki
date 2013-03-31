@@ -4,7 +4,7 @@
 
 The index page of the scans section displays scans which are available to you.
 
-The scan tables are categories in tabs:
+The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started).
 * **Shared**: These are scans which are owned by someone else and their owner
