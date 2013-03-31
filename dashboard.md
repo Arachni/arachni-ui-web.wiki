@@ -8,12 +8,12 @@
 
 _All data on that page will be refreshed automatically every few seconds._
 
-## Chart
+## <a id="Chart" href="#Chart">Chart</a>
 
 Each point on the chart represents a scan (X axis) and the amount of issues that
 scan logged (Y axis).
 
-## Notifications
+## <a id="Notifications" href="#Notifications">Notifications</a>
 
 The Notifications section list actions taken against items which concern you by either being
 owned by you or shared with you.
@@ -22,7 +22,7 @@ Unread notifications are highlighted in pale blue and a widget appears on the to
 corner of the navigation menu that allows you to briefly review them from any page of the
 interface.
 
-## Activities
+## <a id="Activities" href="#Activities">Activities</a>
 
 The Activities list shows your own actions. Users with which you've shared the
 items appearing on that list will see these items in their Notifications.
