@@ -26,13 +26,11 @@ is sufficient as the defaults settings are the most sensible and recomended.
 
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
 
-# <a id='Index' href='#Index'>Index</a>
+## <a id='Index' href='#Index'>Index</a>
 
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
 
 The index page of the scans section displays scans and groups which are available to you.
-
-## <a id='Index-Index' href='#Index-Index'>Index</a>
 
 ### <a id='Index-Tables' href='#Index-Tables'>Tables</a>
 
