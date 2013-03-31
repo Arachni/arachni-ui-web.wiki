@@ -21,7 +21,7 @@
 
 The index page of the scans section displays scans and groups which are available to you.
 
-## Tables
+## <a id='Tables' href='#Tables'>Tables</a>
 
 [![Scan tables](/images/scan_index_tables.png)](/images/scan_index_tables.png)
 
@@ -40,7 +40,7 @@ The scan tables are categorized in tabs:
     It lists every scan running on the system which is not a member of the first
     2 categories.
 
-## Groups
+## <a id='Groups' href='#Groups'>Groups</a>
 
 [![Scan groups](/images/scan_index_groups.png)](/images/scan_index_groups.png)
 
