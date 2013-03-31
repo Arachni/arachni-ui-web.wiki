@@ -1,6 +1,6 @@
 # Dashboard
 
-[![Dashboard](images/dashboard_with_more_stuff.png)](/images/dashboard_with_more_stuff.png)
+[![Dashboard](images/dashboard.png)](/images/dashboard_with_more_stuff.png)
 
 _All data on that page will be refreshed automatically every few seconds._
 
