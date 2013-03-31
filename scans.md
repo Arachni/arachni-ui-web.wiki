@@ -1,8 +1,10 @@
 # Scans
 
-* [Tables](#Tables)
-* [Groups](#Groups)
-  * [Filtering](#Groups-Filtering)
+* [Index](#Index)
+  * [Tables](#Index-Tables)
+  * [Groups](#Index-Groups)
+      * [Filtering](#Index-Groups-Filtering)
+* [New scan](#New-scan)
 * [Scan details](#Scan-details)
   * [Views](#Scan-details-Views)
       * [Default](#Scan-details-Views-Default)
@@ -21,7 +23,9 @@
 
 The index page of the scans section displays scans and groups which are available to you.
 
-## <a id='Tables' href='#Tables'>Tables</a>
+## <a id='Index-Index' href='#Index-Index'>Index</a>
+
+### <a id='Index-Tables' href='#Index-Tables'>Tables</a>
 
 [![Scan tables](/images/scan_index_tables.png)](/images/scan_index_tables.png)
 
@@ -40,7 +44,7 @@ The scan tables are categorized in tabs:
     It lists every scan running on the system which is not a member of the first
     2 categories.
 
-## <a id='Groups' href='#Groups'>Groups</a>
+### <a id='Index-Groups' href='#Index-Groups'>Groups</a>
 
 [![Scan groups](/images/scan_index_groups.png)](/images/scan_index_groups.png)
 
@@ -58,7 +62,7 @@ Like Scans, Groups are divided in 3 categories:
 * **Shared**
 * **Other's**
 
-### <a id='Groups-Filtering' href='#Groups-Filtering'>Filtering</a>
+#### <a id='Index-Groups-Filtering' href='#Index-Groups-Filtering'>Filtering</a>
 
 [![Selected scan group](/images/scan_index_group_show.png)](/images/scan_index_group_show.png)
 
