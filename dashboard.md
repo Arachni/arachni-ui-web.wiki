@@ -1,6 +1,10 @@
 # Dashboard
 
-[![Dashboard](images/dashboard.png)](/images/dashboard_with_more_stuff.png)
+* [Chart](#Chart)
+* [Notifications](#Notifications)
+* [Activities](#Activities)
+
+[![Dashboard](/images/dashboard.png)](/images/dashboard_with_more_stuff.png)
 
 _All data on that page will be refreshed automatically every few seconds._
 
