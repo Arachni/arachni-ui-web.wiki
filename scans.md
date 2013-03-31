@@ -120,8 +120,16 @@ Like Scans, Issues can be discussed by allowing users to comment on them.
 
 #### Verification
 
+[![Issue details](/images/issue_show_verification.png)](/images/issue_show_verification.png)
+
 #### Remediation
+
+[![Issue details](/images/issue_show_remediation.png)](/images/issue_remediation.png)
 
 #### Review
 
+[![Issue details](/images/issue_show_review.png)](/images/issue_review.png)
+
 #### Timeline
+
+[![Issue details](/images/issue_show_timeline.png)](/images/issue_timeline.png)
