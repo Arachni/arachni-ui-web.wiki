@@ -116,7 +116,7 @@ This section shows exactly what its title suggests.
 
 Like Scans, Issues can be discussed by allowing users to comment on them.
 
-[![Issue details](/images/issue_show_discussion.png)](/images/issue_discussion.png)
+[![Issue details](/images/issue_show_discussion.png)](/images/issue_show_discussion.png)
 
 #### Verification
 
@@ -124,12 +124,12 @@ Like Scans, Issues can be discussed by allowing users to comment on them.
 
 #### Remediation
 
-[![Issue details](/images/issue_show_remediation.png)](/images/issue_remediation.png)
+[![Issue details](/images/issue_show_remediation.png)](/images/issue_show_remediation.png)
 
 #### Review
 
-[![Issue details](/images/issue_show_review.png)](/images/issue_review.png)
+[![Issue details](/images/issue_show_review.png)](/images/issue_show_review.png)
 
 #### Timeline
 
-[![Issue details](/images/issue_show_timeline.png)](/images/issue_timeline.png)
+[![Issue details](/images/issue_show_timeline.png)](/images/issue_show_timeline.png)
