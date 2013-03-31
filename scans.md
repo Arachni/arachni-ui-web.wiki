@@ -27,8 +27,6 @@ is sufficient as the defaults settings are the most sensible and recomended.
 
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
 
-### <a id='New-scan-Revision' href='#New-scan-Revision'>Revision</a>
-
 ## <a id='Index' href='#Index'>Index</a>
 
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
