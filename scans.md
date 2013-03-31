@@ -120,16 +120,30 @@ Like Scans, Issues can be discussed by allowing users to comment on them.
 
 #### Verification
 
+This section shows the manual verification steps one followed to prove that the issue indeed exists.
+
+_Only appears when the issue has been reviewed accordingly._
+
 [![Issue details](/images/issue_show_verification.png)](/images/issue_show_verification.png)
 
 #### Remediation
+
+This section shows the steps one should follow to fix the issue.
+
+_Only appears when the issue has been reviewed accordingly._
 
 [![Issue details](/images/issue_show_remediation.png)](/images/issue_show_remediation.png)
 
 #### Review
 
+Allows for some basic review options like marking an issue as fixed, false positive, verified etc.
+
+_This review status will be reflected in the Scan's issues table._
+
 [![Issue details](/images/issue_show_review.png)](/images/issue_show_review.png)
 
 #### Timeline
+
+Lists changes to the Issue's review status.
 
 [![Issue details](/images/issue_show_timeline.png)](/images/issue_show_timeline.png)
