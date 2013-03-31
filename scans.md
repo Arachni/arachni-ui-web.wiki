@@ -47,7 +47,7 @@ Like Scans, Groups are divided in 3 categories:
 
 Selecting a group filters which scans appear on the tables.
 
-## Details
+## Scan details
 
 **Default view:**
 [![Scan details](/images/scan_show.png)](/images/scan_show.png)
@@ -58,4 +58,9 @@ Selecting a group filters which scans appear on the tables.
 **Showing charts:**
 [![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
 
+### Issues
+
+[![Scan details](/images/scan_show_issues.png)](/images/scan_show_issues.png)
+
+### Isue details
 
