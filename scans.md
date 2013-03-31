@@ -49,4 +49,13 @@ Selecting a group filters which scans appear on the tables.
 
 ## Details
 
+**Default view:**
 [![Scan details](/images/scan_show.png)](/images/scan_show.png)
+
+**Showing comments:**
+[![Scan details](/images/scan_show_comments.png)](/images/scan_show_comments.png)
+
+**Showing charts:**
+[![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
+
+
