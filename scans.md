@@ -1,5 +1,5 @@
 
-```html:home```
+```html:Home```
 
 # Scans
 
