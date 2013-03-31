@@ -7,8 +7,10 @@ The index page of the scans section displays scans which are available to you.
 The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
-  * Monitor their progress
+  * View details ([[images/scan_index_show_button.png]])
   * Pause/Resume
+  * Stop
+  * Update group memberships
   * Share
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
