@@ -1,6 +1,6 @@
 # Scans
 
-[![Scans](images/scans.png)](/images/scans.png)
+[![Scans](images/scans.png)](/images/scan_index.png)
 
 The index page of the scans section displays scans which are available to you.
 
