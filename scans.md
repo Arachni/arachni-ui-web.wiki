@@ -14,6 +14,7 @@ The scan tables are categorized in tabs:
   * Share ([[images/scan_index_share_button.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
+  * View details ([[images/scan_index_show_button.png]])
 * **Other's**: This is a privilledged tab and is only visible to administrators.
     It lists every scan running on the system which is not a member of the first
     2 categories.
