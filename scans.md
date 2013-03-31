@@ -1,3 +1,6 @@
+
+```html:home```
+
 # Scans
 
 * [New](#New-scan)
