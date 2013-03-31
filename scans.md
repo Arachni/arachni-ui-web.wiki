@@ -110,11 +110,11 @@ issue display page is split into sections:
 [![Issue details](/images/issue_show_technical_details_1.png)](/images/issue_show_technical_details_1.png)
 [![Issue details](/images/issue_show_technical_details_2.png)](/images/issue_show_technical_details_2.png)
 
+#### Discussion
+
 #### Verification
 
 #### Remediation
-
-#### Discussion
 
 #### Review
 
