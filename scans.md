@@ -46,3 +46,7 @@ Like Scans, Groups are divided in 3 categories:
 [![Selected scan group](/images/scan_index_group_show.png)](/images/scan_index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
+
+## Details
+
+[![Scan details](/images/scan_show.png)](/images/scan_show.png)
