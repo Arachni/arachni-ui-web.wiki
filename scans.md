@@ -11,6 +11,11 @@
   * <a href="#Scan-details-Issues">Issues</a>
       * <a href="#Scan-details-Issues-Issue-details">Issue details</a>
           * <a href="#Scan-details-Issues-Issue-details-Technical-details">Technical details</a>
+          * <a href="#Scan-details-Issues-Issue-details-Discussion">Discussion</a>
+          * <a href="#Scan-details-Issues-Issue-details-Verification">Verification</a>
+          * <a href="#Scan-details-Issues-Issue-details-Remediation">Remediation</a>
+          * <a href="#Scan-details-Issues-Issue-details-Review">Review</a>
+          * <a href="#Scan-details-Issues-Issue-details-Timeline">Timeline</a>
 
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
 
