@@ -17,6 +17,7 @@
           * [Verification](#Scan-details-Issues-Issue-details-Verification)
           * [Remediation](#Scan-details-Issues-Issue-details-Remediation)
           * [Review](#Scan-details-Issues-Issue-details-Review)
+              * [Automatic](#Scan-details-Issues-Issue-details-Review-Automatic)
           * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
 * [Revisions](#Revisions)
 
@@ -170,6 +171,8 @@ Allows for some basic review options like marking an issue as fixed, false posit
 _This review status will be reflected in the Scan's issues table._
 
 [![Issue details](/images/issue_show_review.png)](/images/issue_show_review.png)
+
+##### <a id='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
 
 #### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
 
