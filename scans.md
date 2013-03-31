@@ -1,21 +1,21 @@
 # Scans
 
-* <a href="#Tables">Tables</a>
-* <a href="#Groups">Groups</a>
-  * <a href="#Groups-Filtering">Filtering</a>
-* <a href="#Scan-details">Scan details</a>
-  * <a href="#Scan-details-Views">Views</a>
-      * <a href="#Scan-details-Views-Default">Default</a>
-      * <a href="#Scan-details-Views-With-comments">With comments</a>
-      * <a href="#Scan-details-Views-Default-With-charts">With charts</a>
-  * <a href="#Scan-details-Issues">Issues</a>
-      * <a href="#Scan-details-Issues-Issue-details">Issue details</a>
-          * <a href="#Scan-details-Issues-Issue-details-Technical-details">Technical details</a>
-          * <a href="#Scan-details-Issues-Issue-details-Discussion">Discussion</a>
-          * <a href="#Scan-details-Issues-Issue-details-Verification">Verification</a>
-          * <a href="#Scan-details-Issues-Issue-details-Remediation">Remediation</a>
-          * <a href="#Scan-details-Issues-Issue-details-Review">Review</a>
-          * <a href="#Scan-details-Issues-Issue-details-Timeline">Timeline</a>
+* [Tables](#Tables)
+* [Groups](#Groups)
+  * [Filtering](#Groups-Filtering)
+* [Scan details](#Scan-details)
+  * [Views](#Scan-details-Views)
+      * [Default](#Scan-details-Views-Default)
+      * [With comments](#Scan-details-Views-With-comments)
+      * [With charts](#Scan-details-Views-Default-With-charts)
+  * [Issues](#Scan-details-Issues)
+      * [Issue details](#Scan-details-Issues-Issue-details)
+          * [Technical details](#Scan-details-Issues-Issue-details-Technical-details)
+          * [Discussion](#Scan-details-Issues-Issue-details-Discussion)
+          * [Verification](#Scan-details-Issues-Issue-details-Verification)
+          * [Remediation](#Scan-details-Issues-Issue-details-Remediation)
+          * [Review](#Scan-details-Issues-Issue-details-Review)
+          * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
 
 [![Scans](/images/scan_index.png)](/images/scan_index.png)
 
