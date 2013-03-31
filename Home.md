@@ -16,11 +16,6 @@ your memory.
 Allows you to start and manage scans, overview the status/progress of active ones and
 review finished ones. It also lets you share scans with other users and groups.
 
-### [[Groups]]
-
-Groups allow you to organize scans into bundles and share them with others.
-It is basically a way to easily associate multiple users with multiple scans.
-
 ## [[Profiles]]
 
 Allows you to create, manage and share scan configuration profiles.
