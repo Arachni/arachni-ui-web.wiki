@@ -40,3 +40,7 @@ Like Scans, Groups are divided in 3 categories:
 * **Yours**
 * **Shared**
 * **Other's**
+
+### Filtering
+
+[![Selected scan group](/images/scan_index_group_show.png)](/images/scan_index_group_show.png)
