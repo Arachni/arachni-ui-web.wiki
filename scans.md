@@ -6,6 +6,7 @@
       * [Type](#New-scan-Advanced-options-Type)
           * [Direct](#New-scan-Advanced-options-Type-Direct)
           * [Remote](#New-scan-Advanced-options-Type-Remote)
+              * [Load balance](#New-scan-Advanced-options-Type-Remote-Load-balance)
           * [High-Performance Grid](#New-scan-Advanced-options-Type-High-Performance-grid)
 * [Index](#Index)
   * [Tables](#Index-Tables)
@@ -78,6 +79,10 @@ and use it to perform the scan. This is the **default** and simplest type as it 
 any assisting services to be available in order to perform a scan.
 
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
+
+###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
+
+
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
 ## <a id='Index' href='#Index'>Index</a>
