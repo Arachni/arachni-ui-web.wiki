@@ -84,6 +84,9 @@ _For this, you will need a [[Dispatcher]] to be available._
 
 [![Direct Type advanced options](images/scan_new_advanced_options_type_direct.png)](images/scan_new_advanced_options_type_direct.png)
 
+When specifying a Dispatcher, the scanner Instance will be provided by it and the scan will run/originate
+from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
+machines and distribute the workload of many scans across them.
 
 ###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
 
