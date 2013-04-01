@@ -72,7 +72,7 @@ Scan Types control how the Scan workload is to be distributed, with the default 
 
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
 
-[![Type advanced options](images/scan_new_advanced_options_type.png)](images/scan_new_advanced_options_type.png)
+[![Type advanced options](images/scan_new_advanced_options_type_direct.png)](images/scan_new_advanced_options_type_direct.png)
 
 The Direct scan type tells the WebUI to spawn a scanner Instance on the machine on which it runs
 and use it to perform the scan. This is the **default** and simplest type as it doesn't need
@@ -82,7 +82,7 @@ any assisting services to be available in order to perform a scan.
 
 _For this, you will need a [[Dispatcher]] to be available._
 
-[![Direct Type advanced options](images/scan_new_advanced_options_type_direct.png)](images/scan_new_advanced_options_type_direct.png)
+[![Direct Type advanced options](images/scan_new_advanced_options_type_remote.png)](images/scan_new_advanced_options_type_remote.png)
 
 When specifying a Dispatcher, the scanner Instance will be provided by it and the scan will run/originate
 from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
