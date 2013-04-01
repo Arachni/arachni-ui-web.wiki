@@ -298,8 +298,27 @@ Lists changes to the Issue's review status.
 [![Issue details](images/issue_show_timeline.png)](images/issue_show_timeline.png)
 
 ## <a id='Revisions' href='#Revisions'>Revisions</a>
+
+Scan revisions are repeats of finished scans but they only log new information, information
+which has not been already been acquired by previous revisions (the first scan is considered
+the root revision).
+
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
+
+Since we're no longer working fresh, earlier revisions provide us with info that we can use
+to make the job of future revisions easier.
+
+For example, new revisions can use the combination of sitemaps of previous revisions to either
+extend the scope of the crawl or skip the crawl altogether.
+
+
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
 #### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
+
+This means that revisions will only log issues that have not already appeared in previous revisions
+in order to make reviewing easier. However, if an issue that appeared in a previous revision does not
+appear in a future one, that issue will be automatically marked as "fixed" and you will receive a
+relevant notification about it (and you'll also be able to see that in an Issue's timeline).
+
 ##### <a id='Revisions-Details-Issues-Review' href='#Revisions-Details-Issues-Review'>Review</a>
