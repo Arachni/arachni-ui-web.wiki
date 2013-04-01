@@ -90,6 +90,7 @@ machines and distribute the workload of many scans across them.
 
 ###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
 
+[![Direct Type advanced options](images/scan_new_advanced_options_type_remote_load_balance.png)](images/scan_new_advanced_options_type_remote_load_balance.png)
 
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
