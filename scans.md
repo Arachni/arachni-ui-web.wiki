@@ -55,6 +55,8 @@ allows you a few more interesting deployment options.
 
 #### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
 
+[![Instance count advanced options](images/scan_new_advanced_options_instance_count.png)](images/scan_new_advanced_options_instance_count.png)
+
 This option allows you to specify how many Instances (scanner processes) should share the workload
 for the Scan you're about to perform. Using multiple Instances can lead to better utilization of
 your machine's resources (like CPU cores and network bandwidth) and thus result in much faster scans.
