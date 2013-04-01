@@ -30,14 +30,14 @@
   * [Index](#Revisions-Index)
   * [Details](#Revisions-Details)
       * [Issues](#Revisions-Details-Issues)
-          * [Review](#Revisions-Details-Issues-Review) 
+          * [Review](#Revisions-Details-Issues-Review)
 
 ## <a id='New-scan' href='#New-scan'>New</a>
 
 Only a minimal amount of information is required to start a new scan, just the taret URL
 is sufficient as the defaults settings are the most sensible and recomended.
 
-[![New scan](/images/scan_new.png)](/images/scan_new.png)
+[![New scan](images/scan_new.png)](images/scan_new.png)
 
 ### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
 
@@ -51,7 +51,7 @@ The default way a scan is performed goes something like this:
 However, this is not the only way to perform a scan. Arachni has a very distributed nature and that
 allows you a few more interesting deployment options.
 
-[![New scan advanced options](/images/scan_new_advanced_options.png)](/images/scan_new_advanced_options.png)
+[![New scan advanced options](images/scan_new_advanced_options.png)](images/scan_new_advanced_options.png)
 
 #### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
@@ -61,32 +61,32 @@ allows you a few more interesting deployment options.
 
 ## <a id='Index' href='#Index'>Index</a>
 
-[![Scans](/images/scan_index.png)](/images/scan_index.png)
+[![Scans](images/scan_index.png)](images/scan_index.png)
 
 The index page of the scans section displays scans and groups which are available to you.
 
 ### <a id='Index-Tables' href='#Index-Tables'>Tables</a>
 
-[![Scan tables](/images/scan_index_tables.png)](/images/scan_index_tables.png)
+[![Scan tables](images/scan_index_tables.png)](images/scan_index_tables.png)
 
 The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
-  * View details ([[/images/scan_index_show_button.png]])
-  * Pause/Resume ([[/images/scan_index_pause_button.png]]/[[/images/scan_index_resume_button.png]])
-  * Stop ([[/images/scan_index_stop_button.png]])
-  * Update group memberships ([[/images/scan_index_groups_button.png]])
-  * Share ([[/images/scan_index_share_button.png]])
+  * View details ([[images/scan_index_show_button.png]])
+  * Pause/Resume ([[images/scan_index_pause_button.png]]/[[images/scan_index_resume_button.png]])
+  * Stop ([[images/scan_index_stop_button.png]])
+  * Update group memberships ([[images/scan_index_groups_button.png]])
+  * Share ([[images/scan_index_share_button.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
-  * View details ([[/images/scan_index_show_button.png]])
+  * View details ([[images/scan_index_show_button.png]])
 * **Other's**: This is a privilledged tab and is only visible to administrators.
     It lists every scan running on the system which is not a member of the first
     2 categories.
 
 ### <a id='Index-Groups' href='#Index-Groups'>Groups</a>
 
-[![Scan groups](/images/scan_index_groups.png)](/images/scan_index_groups.png)
+[![Scan groups](images/scan_index_groups.png)](images/scan_index_groups.png)
 
 Groups serve as scan containers which can be shared with other users thus allowing you
 to organize and collaborate on scans with ease. Scans and Users can belong to multiple
@@ -104,7 +104,7 @@ Like Scans, Groups are divided in 3 categories:
 
 #### <a id='Index-Groups-Filtering' href='#Index-Groups-Filtering'>Filtering</a>
 
-[![Selected scan group](/images/scan_index_group_show.png)](/images/scan_index_group_show.png)
+[![Selected scan group](images/scan_index_group_show.png)](images/scan_index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
 
@@ -117,13 +117,13 @@ info you feel more comfortable with.
 
 #### <a id='Scan-details-Views-Default' href='#Scan-details-Views-Default'>Default</a>
 
-[![Scan details](/images/scan_show.png)](/images/scan_show.png)
+[![Scan details](images/scan_show.png)](images/scan_show.png)
 
 The default view consists of the progress bar, some controls, scan statistics and the issues table.
 
 #### <a id='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
 
-[![Scan details](/images/scan_show_comments.png)](/images/scan_show_comments.png)
+[![Scan details](images/scan_show_comments.png)](images/scan_show_comments.png)
 
 Users can comment on scans which are accessible to them.
 
@@ -132,7 +132,7 @@ use the relevant controls on the sidebar on the left.
 
 #### <a id='Scan-details-Views-Default-With-charts' href='#Scan-details-Views-Default-With-charts'>With charts</a>
 
-[![Scan details](/images/scan_show_charts.png)](/images/scan_show_charts.png)
+[![Scan details](images/scan_show_charts.png)](images/scan_show_charts.png)
 
 Everybody likes charts but they take too much space away from data which are much more
 useful, thus, if you want to see some relatively pretty charts you will have to alter their
@@ -140,7 +140,7 @@ visibility status (as with the comments above) using the controls on the left.
 
 ### <a id='Scan-details-Issues' href='#Scan-details-Issues'>Issues</a>
 
-[![Scan details](/images/scan_show_issues.png)](/images/scan_show_issues.png)
+[![Scan details](images/scan_show_issues.png)](images/scan_show_issues.png)
 
 The issues table shows you what issues the scan has found thus far, along with some basic
 information about them.
@@ -170,14 +170,14 @@ issue display page is split into sections:
 
 This section shows exactly what its title suggests.
 
-[![Issue details](/images/issue_show_technical_details_1.png)](/images/issue_show_technical_details_1.png)
-[![Issue details](/images/issue_show_technical_details_2.png)](/images/issue_show_technical_details_2.png)
+[![Issue details](images/issue_show_technical_details_1.png)](images/issue_show_technical_details_1.png)
+[![Issue details](images/issue_show_technical_details_2.png)](images/issue_show_technical_details_2.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
 
 Like Scans, Issues can be discussed by allowing users to comment on them.
 
-[![Issue details](/images/issue_show_discussion.png)](/images/issue_show_discussion.png)
+[![Issue details](images/issue_show_discussion.png)](images/issue_show_discussion.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Verification' href='#Scan-details-Issues-Issue-details-Verification'>Verification</a>
 
@@ -185,7 +185,7 @@ This section shows the manual verification steps one followed to prove that the 
 
 _Only appears when the issue has been reviewed accordingly._
 
-[![Issue details](/images/issue_show_verification.png)](/images/issue_show_verification.png)
+[![Issue details](images/issue_show_verification.png)](images/issue_show_verification.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Remediation' href='#Scan-details-Issues-Issue-details-Remediation'>Remediation</a>
 
@@ -193,7 +193,7 @@ This section shows the steps one should follow to fix the issue.
 
 _Only appears when the issue has been reviewed accordingly._
 
-[![Issue details](/images/issue_show_remediation.png)](/images/issue_show_remediation.png)
+[![Issue details](images/issue_show_remediation.png)](images/issue_show_remediation.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Review' href='#Scan-details-Issues-Issue-details-Review'>Review</a>
 
@@ -201,7 +201,7 @@ Allows for some basic review options like marking an issue as fixed, false posit
 
 _This review status will be reflected in the Scan's issues table._
 
-[![Issue details](/images/issue_show_review.png)](/images/issue_show_review.png)
+[![Issue details](images/issue_show_review.png)](images/issue_show_review.png)
 
 ##### <a id='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
 
@@ -218,12 +218,12 @@ If something doesn't add up, the issues that are suspicious are flagged as untru
 the need for human verification and closer examination.
 
 While the scan is still running untrusted issues will appear to be legitimate:
-[![Issue automatic review](/images/issue_show_review_automatic.png)](/images/issue_show_review_automatic.png)
+[![Issue automatic review](images/issue_show_review_automatic.png)](images/issue_show_review_automatic.png)
 
 This is because the system cannot have the _full-picture_ until the scan finishes.
 However, once the scan completes the meta-analysis takes place and flags untrusted issues appropriately:
-[![Issue automatic review](/images/issue_show_review_automatic2.png)](/images/issue_show_review_automatic2.png)
-[![Issue automatic review](/images/issue_show_review_automatic3.png)](/images/issue_show_review_automatic3.png)
+[![Issue automatic review](images/issue_show_review_automatic2.png)](images/issue_show_review_automatic2.png)
+[![Issue automatic review](images/issue_show_review_automatic3.png)](images/issue_show_review_automatic3.png)
 
 The untrusted issue is shown to be _pending verification_ because, as its remark says:
 
@@ -234,7 +234,7 @@ The untrusted issue is shown to be _pending verification_ because, as its remark
 
 Lists changes to the Issue's review status.
 
-[![Issue details](/images/issue_show_timeline.png)](/images/issue_show_timeline.png)
+[![Issue details](images/issue_show_timeline.png)](images/issue_show_timeline.png)
 
 ## <a id='Revisions' href='#Revisions'>Revisions</a>
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
