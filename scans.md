@@ -80,6 +80,11 @@ any assisting services to be available in order to perform a scan.
 
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
 
+_For this, you will need a [[Dispatcher] to be available._
+
+[![Direct Type advanced options](images/scan_new_advanced_options_type_direct.png)](images/scan_new_advanced_options_type_direct.png)
+
+
 ###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
 
 
