@@ -96,6 +96,9 @@ This option will assign the Scan to the least burdened available Dispatcher auto
 
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
+###### <a id='New-scan-Advanced-options-Type-High-Performance-Grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-Grid-Load-balance'>Load balance</a>
+
+
 ## <a id='Index' href='#Index'>Index</a>
 
 [![Scans](images/scan_index.png)](images/scan_index.png)
