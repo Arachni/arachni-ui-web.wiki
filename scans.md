@@ -111,12 +111,14 @@ This ends up resulting in a sort of line aggregation, utilizing multiple bandwid
 a single scan. Thus, multiple bandwidth lines can be virtually combined to form a big one to be
 used for the scan.
 
-You have the option of selecting the master Dispatcher (which will provide the Master Instance);
+You have the option of selecting the master Dispatcher (which will provide the _Master_ Instance);
 however, the rest of the instances will be selected on a load-balancing basis from other Grid Dispatchers.
 
 ###### <a id='New-scan-Advanced-options-Type-High-Performance-grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
 
 [![Direct Type advanced options](images/scan_new_advanced_options_type_high_performance_grid_load_balancing.png)](images/scan_new_advanced_options_type_high_performance_grid_load_balancing.png)
+
+The _Load balance_ option picks the least burdened Dispatcher to provide the _Master_ Instance.
 
 ## <a id='Index' href='#Index'>Index</a>
 
