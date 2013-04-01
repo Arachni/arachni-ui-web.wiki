@@ -59,6 +59,9 @@ This option allows you to specify how many Instances (scanner processes) should 
 for the Scan you're about to perform. Using multiple Instances can lead to better utilization of
 your machine's resources (like CPU cores and network bandwidth) and thus result in much faster scans.
 
+However, high-performance distribution is still an **experimental** feature and can lead to
+stability issues or decreased scan coverage.
+
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
