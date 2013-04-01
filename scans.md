@@ -92,6 +92,8 @@ machines and distribute the workload of many scans across them.
 
 [![Direct Type advanced options](images/scan_new_advanced_options_type_remote_load_balance.png)](images/scan_new_advanced_options_type_remote_load_balance.png)
 
+This option will assign the Scan to the least burdened available Dispatcher automatically.
+
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
 ## <a id='Index' href='#Index'>Index</a>
