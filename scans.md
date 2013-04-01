@@ -300,7 +300,7 @@ Lists changes to the Issue's review status.
 ## <a id='Revisions' href='#Revisions'>Revisions</a>
 
 Scan revisions are repeats of finished scans but they only log new information, information
-which has not been already been acquired by previous revisions (the first scan is considered
+which has not already been acquired by previous revisions (the first scan is considered
 the root revision).
 
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
