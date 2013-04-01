@@ -66,6 +66,9 @@ stability issues and/or decreased scan coverage.
 
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
 
+Scan Types control how the Scan workload is to be distributed, with the default being the
+[Direct](#New-scan-Advanced-options-Type-Direct) one.
+
 [![Type advanced options](images/scan_new_advanced_options_type.png)](images/scan_new_advanced_options_type.png)
 
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
