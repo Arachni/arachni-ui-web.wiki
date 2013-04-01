@@ -54,6 +54,11 @@ allows you a few more interesting deployment options.
 [![New scan advanced options](images/scan_new_advanced_options.png)](images/scan_new_advanced_options.png)
 
 #### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
+
+This option allows you to specify how many Instances (scanner processes) should share the workload
+for the Scan you're about to perform. Using multiple Instances can lead to better utilization of
+your machine's resources (like CPU cores and network bandwidth) and thus result in much faster scans.
+
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
