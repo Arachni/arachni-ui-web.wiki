@@ -40,6 +40,19 @@ is sufficient as the defaults settings are the most sensible and recomended.
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
 
 ### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
+
+The default way a scan is performed goes something like this:
+
+* The Web UI spawns an RPC Instance on the machine on which it runs.
+* It configures that Instance according to the data you've provided via the _New Scan_ form and starts
+  the scan.
+* It checks up on all running scans at regular intervals.
+
+However, this is not the only way to perform a scan. Arachni has a very distributed nature and that
+allows you a few more interesting deployment options.
+
+[![New scan advanced options](/images/scan_new_advanced_options.png)](/images/scan_new_advanced_options.png)
+
 #### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
