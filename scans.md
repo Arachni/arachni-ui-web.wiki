@@ -2,6 +2,11 @@
 
 * [New](#New-scan)
   * [Advanced options](#New-scan-Advanced-options)
+      * [Instance count](#New-scan-Advanced-options-Instance-count)
+      * [Type](#New-scan-Advanced-options-Type)
+          * [Direct](#New-scan-Advanced-options-Type-Direct)
+          * [Remote](#New-scan-Advanced-options-Type-Remote)
+          * [High-Performance Grid](#New-scan-Advanced-options-Type-High-Performance-grid)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -35,6 +40,11 @@ is sufficient as the defaults settings are the most sensible and recomended.
 [![New scan](/images/scan_new.png)](/images/scan_new.png)
 
 ### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
+#### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
+#### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
+##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
+##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
+##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
 ## <a id='Index' href='#Index'>Index</a>
 
