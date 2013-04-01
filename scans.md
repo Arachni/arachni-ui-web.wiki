@@ -95,7 +95,7 @@ machines and distribute the workload of many scans across them.
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
-##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
+##### <a id='New-scan-Advanced-options-Type-High-Performance-grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
 
 ###### <a id='New-scan-Advanced-options-Type-High-Performance-grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
 
