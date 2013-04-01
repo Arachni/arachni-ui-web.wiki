@@ -8,6 +8,7 @@
           * [Remote](#New-scan-Advanced-options-Type-Remote)
               * [Load balance](#New-scan-Advanced-options-Type-Remote-Load-balance)
           * [High-Performance Grid](#New-scan-Advanced-options-Type-High-Performance-grid)
+              * [Load balance](#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -94,9 +95,9 @@ machines and distribute the workload of many scans across them.
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
-##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
+##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
 
-###### <a id='New-scan-Advanced-options-Type-High-Performance-Grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-Grid-Load-balance'>Load balance</a>
+###### <a id='New-scan-Advanced-options-Type-High-Performance-Grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
 
 
 ## <a id='Index' href='#Index'>Index</a>
