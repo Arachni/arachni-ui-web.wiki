@@ -97,7 +97,19 @@ This option will assign the Scan to the least burdened available Dispatcher auto
 
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
 
+_For this, you will need a grid of  [[Dispatchers | Dispatcher]] to be available._
+
 [![Direct Type advanced options](images/scan_new_advanced_options_type_high_performance_grid.png)](images/scan_new_advanced_options_type_high_performance_grid.png)
+
+As the highlighted text says:
+
+>  If the scan is configured to use more than 1 Instance, all Instances will be from Dispatchers with
+unique bandwidth pipes (Pipe-ID). Also, the selected Instance count option will be treated as a maximum
+value in order to satisfy Grid load-balancing and availability requirements.
+
+This ends up resulting in a sort of line aggregation, utilizing multiple bandwidth lines to perform
+a single scan. Thus, multiple bandwidth lines can be virtually combined to form a big one to be
+used for the scan.
 
 ###### <a id='New-scan-Advanced-options-Type-High-Performance-grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
 
