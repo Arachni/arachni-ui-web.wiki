@@ -69,9 +69,14 @@ stability issues and/or decreased scan coverage.
 Scan Types control how the Scan workload is to be distributed, with the default being the
 [Direct](#New-scan-Advanced-options-Type-Direct) one.
 
+##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
+
 [![Type advanced options](images/scan_new_advanced_options_type.png)](images/scan_new_advanced_options_type.png)
 
-##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
+The Direct scan type tells the WebUI to spawn a scanner Instance on the machine on which it runs
+and use it to perform the scan. This is the **default** and simplest type as it doesn't need
+any assisting services to be available in order to perform a scan.
+
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
 
