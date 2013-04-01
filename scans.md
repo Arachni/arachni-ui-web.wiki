@@ -65,6 +65,9 @@ However, high-performance distribution is still an **experimental** feature and 
 stability issues or decreased scan coverage.
 
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
+
+[![Type advanced options](images/scan_new_advanced_options_type.png)](images/scan_new_advanced_options_type.png)
+
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-Grid' href='#New-scan-Advanced-options-Type-High-Performance-Grid'>High-Performance Grid</a>
