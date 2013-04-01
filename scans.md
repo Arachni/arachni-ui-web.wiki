@@ -108,7 +108,7 @@ unique bandwidth pipes (Pipe-ID). Also, the selected Instance count option will 
 value in order to satisfy Grid load-balancing and availability requirements.
 
 This ends up resulting in a sort of line aggregation, utilizing multiple bandwidth lines to perform
-a single scan. Thus, multiple bandwidth lines can be virtually combined to form a big one to be
+a single scan. Thus, multiple bandwidth lines can be virtually combined to form a single large one to be
 used for the scan.
 
 You have the option of selecting the master Dispatcher (which will provide the _Master_ Instance);
