@@ -62,7 +62,7 @@ for the Scan you're about to perform. Using multiple Instances can lead to bette
 your machine's resources (like CPU cores and network bandwidth) and thus result in much faster scans.
 
 However, high-performance distribution is still an **experimental** feature and can lead to
-stability issues or decreased scan coverage.
+stability issues and/or decreased scan coverage.
 
 #### <a id='New-scan-Advanced-options-Type' href='#New-scan-Advanced-options-Type'>Type</a>
 
