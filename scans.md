@@ -207,7 +207,7 @@ The issues table shows you what issues the scan has found thus far, along with s
 information about them.
 
 For more details you'll have to click on an issue's name, for a brief description you can
-click on a table row and the rao will expand revealing the issue's description.
+click on a table row and it will expand revealing the issue's description.
 
 To make issue reviews easier, the issues table is separated into categories based on the
 review status of the issues it lists. As usual, the categories are presented as tabs:
