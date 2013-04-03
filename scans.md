@@ -311,16 +311,19 @@ the webapp we need to test and place it under the group _Revision demo_:
 
 [![New scan](images/scan_new_root_revision.png)](images/scan_new_root_revision.png)
 
-And let's now say that the scan found a lot of vulnerabilities:
+This being the first time the webapp was tested, the scan found a lot of vulnerabilities:
 
 [![New scan](images/scan_show_root_revision.png)](images/scan_show_root_revision.png)
 
-Since we're no longer working fresh, earlier revisions provide us with info that we can use
-to make the job of future revisions easier.
+Now, we need to show this to the devs and ask them to fix these issues. After they hapily
+obliged and took care of these issues it's time to, once again, scan the webapp to
+make sure everything is OK.
+
+Thankfully, since we're no longer working fresh, earlier revisions can provide us with
+info that we can use to make the job of future revisions easier.
 
 For example, new revisions can use the combination of sitemaps of previous revisions to either
 extend the scope of the crawl or skip it altogether.
-
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
