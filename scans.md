@@ -134,6 +134,8 @@ The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
   * View details ([[images/scan_index_show_button.png]])
+  * Repeat ([[images/scan_index_repeat_button.png]]) -- Repeat the scan, creating a
+    new [revision](#Revision).
   * Pause/Resume ([[images/scan_index_pause_button.png]]/[[images/scan_index_resume_button.png]])
   * Stop ([[images/scan_index_stop_button.png]])
   * Update group memberships ([[images/scan_index_groups_button.png]])
