@@ -355,7 +355,7 @@ allowing you to see:
 
 As you can see from the above screenshot, this revision logged no issues; **however**, this
 does not mean that the webapp **has** no issues. As mentioned earlier, revisions only add
-**new** information and in this case no new issues were found but no old ones were fixed neither.
+**new** information and in this case no new issues were found but no old ones were fixed either.
 So nothing was changed.
 
 New revisions only log issues which have not already appeared in previous revisions in order
