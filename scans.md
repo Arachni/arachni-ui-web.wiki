@@ -324,6 +324,8 @@ Since the Web interface makes this process easy enough, we didn't put up a fight
 and instead just went with it.
 So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/scan_index_repeat_button.png]]) button.
 
+[![New scan](images/scan_index_revision_group.png)](images/scan_index_revision_group.png)
+
 Thankfully, since we're no longer working fresh, earlier revisions can provide us with
 info that we can use to make the job of future revisions easier.
 
