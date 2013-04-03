@@ -345,6 +345,12 @@ have changed and we can just use the sitemap of the previous scan and avoid a us
 
 [![Revision 1 details](images/scan_revison_show_1.png)](images/scan_revison_show_1.png)
 
+The screen is quite familiar, the only difference is the _REVISIONS_ menu on the left,
+allowing you to see:
+
+* An _Overview_ of all revisions -- Issues from all revisions combined for easy review.
+* Issues of individual revisions.
+
 #### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
 
 As you can see from the above screenshot, this revision logged no issues; **however**, this
