@@ -313,6 +313,10 @@ the company's new killer webapp and place it under the group _Revision demo_:
 
 [![New scan](images/scan_new_root_revision.png)](images/scan_new_root_revision.png)
 
+(It's good practice to make a copy of the [[Profile]] you plan to use, for that specific webapp,
+if you plan on repeating a scan. That way you'll be able to update things like session cookies
+without interferring with other users/scans who are about to use that same [[Profile]].)
+
 This being the first time the webapp was tested, the scan found a lot of vulnerabilities:
 
 [![New scan](images/scan_show_root_revision.png)](images/scan_show_root_revision.png)
@@ -333,8 +337,7 @@ For example, new revisions can use the combination of sitemaps of previous revis
 extend the scope of the crawl or skip it altogether.
 
 And since we're scanning the same version of the webapp, we know that the sitemap won't
-have been affected and we can just use the sitemap of the previous scan and avoid a useless
-crawl.
+have changed and we can just use the sitemap of the previous scan and avoid a useless crawl.
 
 [![New revision](images/scan_revison_new_1.png)](images/scan_revison_new_1.png)
 
