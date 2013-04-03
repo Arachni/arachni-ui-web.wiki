@@ -342,6 +342,9 @@ have changed and we can just use the sitemap of the previous scan and avoid a us
 [![New revision](images/scan_revison_new_1.png)](images/scan_revison_new_1.png)
 
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
+
+[![Revision 1 details](images/scan_revison_show_1.png)](images/scan_revison_show_1.png)
+
 #### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
 
 New revisions will only log issues which have not already appeared in previous revisions in order
