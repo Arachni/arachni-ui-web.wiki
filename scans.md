@@ -347,7 +347,12 @@ have changed and we can just use the sitemap of the previous scan and avoid a us
 
 #### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
 
-New revisions will only log issues which have not already appeared in previous revisions in order
+As you can see from the above screenshot, this revision logged no issues; **however**, this
+does not mean that the webapp **has** no issues. As mentioned earlier, revisions only add
+**new** information and in this case no new issues were found but no old ones were fixed neither.
+So nothing was changed.
+
+New revisions only log issues which have not already appeared in previous revisions in order
 to make reviews easier and avoid storing and burdening you with duplicate information.
 
 However, if an issue that appeared in a previous revision does not appear in a future one, that
