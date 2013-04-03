@@ -29,10 +29,10 @@
           * [Timeline](#Scan-details-Issues-Issue-details-Timeline)
 * [Revisions](#Revisions)
   * [New](#Revisions-New)
-  * [Index](#Revisions-Index)
   * [Details](#Revisions-Details)
       * [Issues](#Revisions-Details-Issues)
           * [Review](#Revisions-Details-Issues-Review)
+  * [Index](#Revisions-Index)
 
 ## <a id='New-scan' href='#New-scan'>New</a>
 
