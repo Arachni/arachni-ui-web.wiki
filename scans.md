@@ -307,9 +307,9 @@ the root revision).
 
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
 
-First of all, you need to have a fininished scan (a _root_ revision) available which you're
+First of all, we need to have a fininished scan (a _root_ revision) available which we're
 going to repeat, so let's for example say that we start a scan against a given version of
-the webapp we need to test and place it under the group _Revision demo_:
+the company's new killer webapp and place it under the group _Revision demo_:
 
 [![New scan](images/scan_new_root_revision.png)](images/scan_new_root_revision.png)
 
@@ -317,15 +317,22 @@ This being the first time the webapp was tested, the scan found a lot of vulnera
 
 [![New scan](images/scan_show_root_revision.png)](images/scan_show_root_revision.png)
 
-Now, we need to show this to the devs and ask them to fix these issues. After they hapily
-obliged and took care of these issues it's time to, once again, scan the webapp to
-make sure everything is OK.
+When we showed those issues to the devs they insisted that the webapp was secure and that
+we scan it again to make sure.
+
+Since the Web interface makes this process easy enough, we didn't put up a fight
+and instead just went with it.
+So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/scan_index_repeat_button.png]]) button.
 
 Thankfully, since we're no longer working fresh, earlier revisions can provide us with
 info that we can use to make the job of future revisions easier.
 
 For example, new revisions can use the combination of sitemaps of previous revisions to either
 extend the scope of the crawl or skip it altogether.
+
+And since we're scanning the same version of the webapp, we know that the sitemap won't
+have been affected and we can just use the sitemap of the previous scan and avoid a useless
+crawl.
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
