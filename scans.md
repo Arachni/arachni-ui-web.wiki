@@ -305,7 +305,7 @@ the root revision).
 
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
 
-First of all, you need to have a fininished scan (_root_ revision) available which you're
+First of all, you need to have a fininished scan (a _root_ revision) available which you're
 going to repeat, so let's for example say that we start a scan against a given revision of
 the webapp we need to test and place it under the group _Revision demo_:
 
