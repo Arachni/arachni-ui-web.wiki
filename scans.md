@@ -31,7 +31,7 @@
   * [New](#Revisions-New)
   * [Details](#Revisions-Details)
       * [Issues](#Revisions-Details-Issues)
-          * [Review](#Revisions-Details-Issues-Review)
+          * [Automatic review](#Revisions-Details-Issues-Automatic-review)
   * [Index](#Revisions-Index)
 
 ## <a id='New-scan' href='#New-scan'>New</a>
@@ -362,9 +362,19 @@ New revisions only log issues which have not already appeared in previous revisi
 to make reviews easier and avoid storing and burdening you with duplicate information.
 
 However, if an issue that appeared in a previous revision does not appear in a future one, that
-issue will be automatically marked as "fixed" and you will receive a relevant notification about
+issue will be automatically marked as _fixed_ and you will receive a relevant notification about
 it (and you'll also be able to see that in an Issue's timeline).
 
-##### <a id='Revisions-Details-Issues-Review' href='#Revisions-Details-Issues-Review'>Review</a>
+##### <a id='Revisions-Details-Issues-Automatic-review' href='#Revisions-Details-Issues-Auotmatic-review'>Automatic review</a>
+
+As mentioned above, issues which don't appear on subsequent revisions will be automatically
+reviewed as _fixed_.
+
+Let's continue with our killer webapp.
+
+After we proved to the devs that the previous results weren't flukes and that the webapp
+is indeed vulnerable, they decided to fix them.
+
+So, we rescan the webapp just like before.
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
