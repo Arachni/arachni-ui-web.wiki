@@ -383,3 +383,8 @@ Now, again, no new issues have been logged but the previous issues have indeed b
 
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
+
+[![Scan index revisions](images/scan_index_with_revisions.png)](images/scan_index_with_revisions.png)
+
+As you can see, the revisions are grouped together and are headed by the _overview_ container.
+
