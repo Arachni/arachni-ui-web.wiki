@@ -341,7 +341,6 @@ have changed and we can just use the sitemap of the previous scan and avoid a us
 
 [![New revision](images/scan_revison_new_1.png)](images/scan_revison_new_1.png)
 
-### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
 #### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
 
@@ -353,3 +352,5 @@ issue will be automatically marked as "fixed" and you will receive a relevant no
 it (and you'll also be able to see that in an Issue's timeline).
 
 ##### <a id='Revisions-Details-Issues-Review' href='#Revisions-Details-Issues-Review'>Review</a>
+
+### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
