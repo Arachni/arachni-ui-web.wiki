@@ -370,11 +370,12 @@ it (and you'll also be able to see that in an Issue's timeline).
 As mentioned above, issues which don't appear on subsequent revisions will be automatically
 reviewed as _fixed_.
 
-Let's continue with our killer webapp.
+Let's continue with our killer webapp. After we proved to the devs that the previous results
+weren't flukes and that the webapp is indeed vulnerable, they decided to fix them.
 
-After we proved to the devs that the previous results weren't flukes and that the webapp
-is indeed vulnerable, they decided to fix them.
+So, we rescan the webapp just like before to make sure that the issues have been fixed.
 
-So, we rescan the webapp just like before.
+[![Revision 2 details](images/scan_revison_show_2.png)](images/scan_revison_show_2.png)
+
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
