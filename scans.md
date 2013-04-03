@@ -377,5 +377,9 @@ So, we rescan the webapp just like before to make sure that the issues have been
 
 [![Revision 2 details](images/scan_revison_show_2.png)](images/scan_revison_show_2.png)
 
+Now, again, no new issues have been logged but the previous issues have indeed been fixed!
+
+[![Root revision fixed details](images/scan_revison_show_root_fixed.png)](images/scan_revison_show_root_fixed.png)
+
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
