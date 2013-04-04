@@ -67,3 +67,12 @@ Add _any_ of these Dispatchers to the web interface and all its neighbours will 
 
 [![Dispatcher show grid](images/dispatchers/show_grid.png)](images/dispatchers/show_grid.png)
 
+As you can see, the _Grid member?_ and _Neighbours_ information is different this time.
+
+### Index
+
+[![Dispatcher index grid](images/dispatchers/index_grid.png)](images/dispatchers/index_grid.png)
+
+As the screenshot shows, the neighbouring Dispatchers of the grid member we added have been automatically added as well.
+
+
