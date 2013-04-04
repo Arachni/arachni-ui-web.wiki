@@ -14,7 +14,7 @@ And then use that Dispatcher's info when creating one:
 
 [![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
 
-## View details
+## Details
 
 [![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
 
@@ -62,3 +62,8 @@ To give you a better idea, let's build a fake Grid on `localhost`:
 Add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
 
 [![Dispatcher new grid](images/dispatchers/new_grid.png)](images/dispatchers/new_grid.png)
+
+### Details
+
+[![Dispatcher show grid](images/dispatchers/show_grid.png)](images/dispatchers/show_grid.png)
+
