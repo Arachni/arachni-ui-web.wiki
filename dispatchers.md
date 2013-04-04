@@ -16,6 +16,8 @@ And then use that Dispatcher's info when creating one:
 
 ## View details
 
+[![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
+
 ## Index
 
 [![Dispatcher index](images/dispatchers/index.png)](images/dispatchers/index.png)
