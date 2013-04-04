@@ -22,8 +22,6 @@ categories facilitated by tabs:
   * Copy ([[images/shared/buttons/copy.png]])
 * **Other's**: Priviledged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
-  * View details ([[images/shared/buttons/show.png]])
-  * Copy ([[images/shared/buttons/copy.png]])
 
 ### Global
 
