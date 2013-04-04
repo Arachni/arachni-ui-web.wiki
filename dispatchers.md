@@ -5,6 +5,10 @@ and use to run perform [[Scans]].
 
 ## New
 
+[![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
+
+## View details
+
 ## Index
 
 [![Dispatcher index](images/dispatchers/index.png)](images/dispatchers/index.png)
@@ -24,5 +28,3 @@ facilitated by tabs:
   * View details ([[images/shared/buttons/show.png]])
 * **Other's**: Priviledged tab, visible to administrators only, showing all Dispatchers which
   are neither yours nor shared with you.
-
-## View details
