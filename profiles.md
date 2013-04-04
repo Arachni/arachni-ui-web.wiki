@@ -7,7 +7,7 @@
 
 [![Profile index](images/profiles/index.png)](images/profiles/index.png)
 
-This page lists all the available Scan configuration profiles while also separating them in
+This page lists all the available Scan configuration Profiles while also separating them in
 categories facilitated by tabs:
 
 * **Yours**: Lists Profiles which you've created which you can:
