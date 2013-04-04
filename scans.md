@@ -140,6 +140,7 @@ The scan tables are categorized in tabs:
   * Stop ([[images/scans/index_stop_button.png]])
   * Update group memberships ([[images/scans/index_groups_button.png]])
   * Share ([[images/scans/index_share_button.png]])
+  * Delete ([[images/scans/index_delete_button.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
   * View details ([[images/scans/index_show_button.png]])
