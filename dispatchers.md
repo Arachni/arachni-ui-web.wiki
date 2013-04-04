@@ -1,7 +1,7 @@
 # Dispatchers
 
 Dispatchers are servers whose only job is to provide Instances which you then configure
-and use to run perform [[Scans]].
+and use to perform [[Scans]].
 
 ## New
 
