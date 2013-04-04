@@ -12,7 +12,7 @@
 Dispatchers are servers whose only job is to provide Instances which you then configure
 and use to perform [[Scans]].
 
-## New
+## <a id="New" href="#New">New</a>
 
 Assuming you want to add a Dispatcher for a given department, you first need to log-in
 to their server and start a Dispatcher:
@@ -23,13 +23,13 @@ And then use that Dispatcher's info when creating one:
 
 [![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
 
-## Details
+## <a id="Details" href="#Details">Details</a>
 
 [![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
 
 Shows you basic information about the selected Dispatcher.
 
-## Index
+## <a id="Index" href="#Index">Index</a>
 
 [![Dispatcher index](images/dispatchers/index.png)](images/dispatchers/index.png)
 
@@ -49,7 +49,7 @@ facilitated by tabs:
 * **Other's**: Priviledged tab, visible to administrators only, showing all Dispatchers which
   are neither yours nor shared with you.
 
-## Grid
+## <a id="Grid" href="#Grid">Grid</a>
 
 A Grid is comprised by many Dispatchers and can be used to perform super-fast
 [Scans](#New-scan-Advanced-options-Type-High-Performance-grid).
@@ -66,19 +66,19 @@ To give you a better idea, let's build a fake Grid on `localhost`:
 
 <em>(For more information, see the Framework wiki page on [Dispatchers](https://github.com/Arachni/arachni/wiki/RPC-server).)</em>
 
-### New
+### <a id="Grid-New" href="#Grid-New">New</a>
 
 Add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
 
 [![Dispatcher new grid](images/dispatchers/new_grid.png)](images/dispatchers/new_grid.png)
 
-### Details
+### <a id="Grid-Details" href="#Grid-Details">Details</a>
 
 [![Dispatcher show grid](images/dispatchers/show_grid.png)](images/dispatchers/show_grid.png)
 
 As you can see, the _Grid member?_ and _Neighbours_ information is different this time.
 
-### Index
+### <a id="Grid-Index" href="#Grid-Index">Index</a>
 
 [![Dispatcher index grid](images/dispatchers/index_grid.png)](images/dispatchers/index_grid.png)
 
