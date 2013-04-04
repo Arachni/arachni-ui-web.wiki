@@ -1,7 +1,7 @@
 # Dispatchers
 
 * [New](#New)
-* [Details](#details)
+* [Details](#Details)
 * [Index](#Index)
   * [Global](#Index-Global)
 * [Grid](#Grid)
