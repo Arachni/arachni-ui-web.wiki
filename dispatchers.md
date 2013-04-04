@@ -51,7 +51,7 @@ facilitated by tabs:
 ## <a id="Grid" href="#Grid">Grid</a>
 
 A Grid is comprised by many Dispatchers and can be used to perform super-fast
-[Scans](#New-scan-Advanced-options-Type-High-Performance-grid).
+[Scans](scans#New-scan-Advanced-options-Type-High-Performance-grid).
 
 The way this works is by virtually combining the bandwidth pipes of many different Dispatcher
 to perform a single scan. However, for that to work you will need to specify pipe identifiers
