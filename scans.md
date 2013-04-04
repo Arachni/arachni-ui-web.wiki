@@ -133,17 +133,17 @@ The index page of the scans section displays scans and groups which are availabl
 The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
-  * View details ([[images/scans/index_show_button.png]])
+  * View details ([[images/shared/buttons/show.png]])
   * Repeat the scan, creating a new [revision](#Revisions)
-    ([[images/scans/index_repeat_button.png]]).
-  * Pause/Resume ([[images/scans/index_pause_button.png]]/[[images/scans/index_resume_button.png]])
-  * Stop ([[images/scans/index_stop_button.png]])
-  * Update group memberships ([[images/scans/index_groups_button.png]])
-  * Share ([[images/scans/index_share_button.png]])
-  * Delete ([[images/scans/index_delete_button.png]])
+    ([[images/shared/buttons/repeat.png]]).
+  * Pause/Resume ([[images/shared/buttons/pause.png]]/[[images/shared/buttons/resume.png]])
+  * Stop ([[images/shared/buttons/stop.png]])
+  * Update group memberships ([[images/shared/buttons/groups.png]])
+  * Share ([[images/shared/buttons/share.png]])
+  * Delete ([[images/shared/buttons/delete.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
-  * View details ([[images/scans/index_show_button.png]])
+  * View details ([[images/shared/buttons/show.png]])
 * **Other's**: This is a privilledged tab and is only visible to administrators.
     It lists every scan running on the system which is not a member of the first
     2 categories.
