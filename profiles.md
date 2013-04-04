@@ -14,10 +14,16 @@ categories facilitated by tabs:
   * Delete ([[images/shared/buttons/delete.png]])
   * Share ([[images/shared/buttons/share.png]])
 * **Shared**: Profiles created by others and shared with you.
+  * View details ([[images/shared/buttons/show.png]])
+  * Copy ([[images/shared/buttons/copy.png]])
 * **Global**: Lists Profiles which have been set to be globally accessible to every user,
   by their owner.
+  * View details ([[images/shared/buttons/show.png]])
+  * Copy ([[images/shared/buttons/copy.png]])
 * **Other's**: Priviledged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
+  * View details ([[images/shared/buttons/show.png]])
+  * Copy ([[images/shared/buttons/copy.png]])
 
 ### Global
 
