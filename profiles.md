@@ -14,7 +14,13 @@ categories facilitated by tabs:
 * **Other's**: Priviledged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
 
+### Global
+
 [![Profile index](images/profiles/index_global.png)](images/profiles/index_global.png)
+
+Global Profiles are accessible to every user in the system and from that group can be selected
+the _Default_ system profile. The _Default_ profile is set by the administrator will be
+preselected for every Scan.
 
 ## New
 
