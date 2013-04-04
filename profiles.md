@@ -9,7 +9,7 @@ categories facilitated by tabs:
 
 * **Yours**: Lists Profiles which you've created.
 * **Shared**: Profiles created by others and shared with you.
-* **Global**: Lists Profiles which have been set to be globally accessible by every user,
+* **Global**: Lists Profiles which have been set to be globally accessible to every user,
   by their owner.
 * **Other's**: Priviledged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
