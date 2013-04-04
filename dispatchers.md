@@ -18,6 +18,8 @@ And then use that Dispatcher's info when creating one:
 
 [![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
 
+### Instances
+
 ## Index
 
 [![Dispatcher index](images/dispatchers/index.png)](images/dispatchers/index.png)
