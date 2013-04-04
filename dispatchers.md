@@ -57,6 +57,8 @@ To give you a better idea, let's build a fake Grid on `localhost`:
 
 <em>(For more information, see the Framework wiki page on [Dispatchers](https://github.com/Arachni/arachni/wiki/RPC-server).)</em>
 
-Next, add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
+### New
+
+Add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
 
 [![Dispatcher new grid](images/dispatchers/new_grid.png)](images/dispatchers/new_grid.png)
