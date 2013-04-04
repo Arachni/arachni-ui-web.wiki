@@ -1,6 +1,9 @@
 # Profiles
 
-## Index
+* [Index](#Index)
+  * [Global](#Index-Global)
+
+## <a id='Index' href='#Index'>Index</a>
 
 [![Profile index](images/profiles/index.png)](images/profiles/index.png)
 
@@ -23,14 +26,10 @@ categories facilitated by tabs:
 * **Other's**: Priviledged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
 
-### Global
+### <a id='Index-Global' href='#Index-Global'>Global</a>
 
 [![Profile index](images/profiles/index_global.png)](images/profiles/index_global.png)
 
 Global Profiles are accessible to every user in the system and from that group can be selected
 the _Default_ system profile. The _Default_ profile is set by the administrator will be
 preselected for every Scan.
-
-## New
-
-[![New Profile](images/profiles/new.png)](images/profiles/new.png)
