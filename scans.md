@@ -39,25 +39,25 @@
 Only a minimal amount of information is required to start a new scan, just the target URL
 is sufficient as the defaults settings are the most sensible and recommended.
 
-[![New scan](images/scan/new.png)](images/scan/new.png)
+[![New scan](images/scans/new.png)](images/scans/new.png)
 
 ### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
 
 The default way a scan is performed goes something like this:
 
 * The Web UI spawns an RPC Instance on the machine on which it runs.
-* It configures that Instance according to the data you've provided via the _New scan/ form and starts
+* It configures that Instance according to the data you've provided via the _New scans/ form and starts
   the scan.
 * It checks up on all running scans at regular intervals.
 
 However, this is not the only way to perform a scan. Arachni has a very distributed nature and that
 allows you a few more interesting deployment options.
 
-[![New scan advanced options](images/scan/new_advanced_options.png)](images/scan/new_advanced_options.png)
+[![New scan advanced options](images/scans/new_advanced_options.png)](images/scans/new_advanced_options.png)
 
 #### <a id='New-scan-Advanced-options-Instance-count' href='#New-scan-Advanced-options-Instance-count'>Instance count</a>
 
-[![Instance count advanced options](images/scan/new_advanced_options_instance_count.png)](images/scan/new_advanced_options_instance_count.png)
+[![Instance count advanced options](images/scans/new_advanced_options_instance_count.png)](images/scans/new_advanced_options_instance_count.png)
 
 This option allows you to specify how many Instances (scanner processes) should share the workload
 for the Scan you're about to perform. Using multiple Instances can lead to better utilization of
@@ -73,7 +73,7 @@ Scan Types control how the Scan workload is to be distributed, with the default 
 
 ##### <a id='New-scan-Advanced-options-Type-Direct' href='#New-scan-Advanced-options-Type-Direct'>Direct</a>
 
-[![Type advanced options](images/scan/new_advanced_options_type_direct.png)](images/scan/new_advanced_options_type_direct.png)
+[![Type advanced options](images/scans/new_advanced_options_type_direct.png)](images/scans/new_advanced_options_type_direct.png)
 
 The Direct scan type tells the WebUI to spawn a scanner Instance on the machine on which it runs
 and use it to perform the scan. This is the **default** and simplest type as it doesn't need
@@ -83,7 +83,7 @@ any assisting services to be available in order to perform a scan.
 
 _For this, you will need a [[Dispatcher]] to be available._
 
-[![Direct Type advanced options](images/scan/new_advanced_options_type_remote.png)](images/scan/new_advanced_options_type_remote.png)
+[![Direct Type advanced options](images/scans/new_advanced_options_type_remote.png)](images/scans/new_advanced_options_type_remote.png)
 
 When specifying a Dispatcher, the scanner Instance will be provided by it and the scan will run/originate
 from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
@@ -91,7 +91,7 @@ machines and distribute the workload of many scans across them.
 
 ###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
 
-[![Direct Type advanced options](images/scan/new_advanced_options_type_remote_load_balance.png)](images/scan/new_advanced_options_type_remote_load_balance.png)
+[![Direct Type advanced options](images/scans/new_advanced_options_type_remote_load_balance.png)](images/scans/new_advanced_options_type_remote_load_balance.png)
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
@@ -99,7 +99,7 @@ This option will assign the Scan to the least burdened available Dispatcher auto
 
 _For this, you will need a grid of  [[Dispatchers | Dispatcher]] to be available._
 
-[![Direct Type advanced options](images/scan/new_advanced_options_type_high_performance_grid.png)](images/scan/new_advanced_options_type_high_performance_grid.png)
+[![Direct Type advanced options](images/scans/new_advanced_options_type_high_performance_grid.png)](images/scans/new_advanced_options_type_high_performance_grid.png)
 
 As the highlighted text says:
 
@@ -116,40 +116,40 @@ however, the rest of the instances will be selected on a load-balancing basis fr
 
 ###### <a id='New-scan-Advanced-options-Type-High-Performance-grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
 
-[![Direct Type advanced options](images/scan/new_advanced_options_type_high_performance_grid_load_balancing.png)](images/scan/new_advanced_options_type_high_performance_grid_load_balancing.png)
+[![Direct Type advanced options](images/scans/new_advanced_options_type_high_performance_grid_load_balancing.png)](images/scans/new_advanced_options_type_high_performance_grid_load_balancing.png)
 
 The _Load balance_ option picks the least burdened Dispatcher to provide the _Master_ Instance.
 
 ## <a id='Index' href='#Index'>Index</a>
 
-[![Scans](images/scan/index.png)](images/scan/index.png)
+[![Scans](images/scans/index.png)](images/scans/index.png)
 
 The index page of the scans section displays scans and groups which are available to you.
 
 ### <a id='Index-Tables' href='#Index-Tables'>Tables</a>
 
-[![Scan tables](images/scan/index_tables.png)](images/scan/index_tables.png)
+[![Scan tables](images/scans/index_tables.png)](images/scans/index_tables.png)
 
 The scan tables are categorized in tabs:
 
 * **Yours**: These are scans which you own (i.e. you have have started) and you can:
-  * View details ([[images/scan/index_show_button.png]])
+  * View details ([[images/scans/index_show_button.png]])
   * Repeat the scan, creating a new [revision](#Revisions)
-    ([[images/scan/index_repeat_button.png]]).
-  * Pause/Resume ([[images/scan/index_pause_button.png]]/[[images/scan/index_resume_button.png]])
-  * Stop ([[images/scan/index_stop_button.png]])
-  * Update group memberships ([[images/scan/index_groups_button.png]])
-  * Share ([[images/scan/index_share_button.png]])
+    ([[images/scans/index_repeat_button.png]]).
+  * Pause/Resume ([[images/scans/index_pause_button.png]]/[[images/scans/index_resume_button.png]])
+  * Stop ([[images/scans/index_stop_button.png]])
+  * Update group memberships ([[images/scans/index_groups_button.png]])
+  * Share ([[images/scans/index_share_button.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
-  * View details ([[images/scan/index_show_button.png]])
+  * View details ([[images/scans/index_show_button.png]])
 * **Other's**: This is a privilledged tab and is only visible to administrators.
     It lists every scan running on the system which is not a member of the first
     2 categories.
 
 ### <a id='Index-Groups' href='#Index-Groups'>Groups</a>
 
-[![Scan groups](images/scan/index_groups.png)](images/scan/index_groups.png)
+[![Scan groups](images/scans/index_groups.png)](images/scans/index_groups.png)
 
 Groups serve as scan containers which can be shared with other users thus allowing you
 to organize and collaborate on scans with ease. Scans and Users can belong to multiple
@@ -167,7 +167,7 @@ Like Scans, Groups are divided in 3 categories:
 
 #### <a id='Index-Groups-Filtering' href='#Index-Groups-Filtering'>Filtering</a>
 
-[![Selected scan group](images/scan/index_group_show.png)](images/scan/index_group_show.png)
+[![Selected scan group](images/scans/index_group_show.png)](images/scans/index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
 
@@ -180,13 +180,13 @@ info you feel more comfortable with.
 
 #### <a id='Scan-details-Views-Default' href='#Scan-details-Views-Default'>Default</a>
 
-[![Scan details](images/scan/show.png)](images/scan/show.png)
+[![Scan details](images/scans/show.png)](images/scans/show.png)
 
 The default view consists of the progress bar, some controls, scan statistics and the issues table.
 
 #### <a id='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
 
-[![Scan details](images/scan/show_comments.png)](images/scan/show_comments.png)
+[![Scan details](images/scans/show_comments.png)](images/scans/show_comments.png)
 
 Users can comment on scans which are accessible to them.
 
@@ -195,7 +195,7 @@ use the relevant controls on the sidebar on the left.
 
 #### <a id='Scan-details-Views-Default-With-charts' href='#Scan-details-Views-Default-With-charts'>With charts</a>
 
-[![Scan details](images/scan/show_charts.png)](images/scan/show_charts.png)
+[![Scan details](images/scans/show_charts.png)](images/scans/show_charts.png)
 
 Everybody likes charts but they take too much space away from data which are much more
 useful, thus, if you want to see some relatively pretty charts you will have to alter their
@@ -233,14 +233,14 @@ issue display page is split into sections:
 
 This section shows exactly what its title suggests.
 
-[![Issue details](images/issue/show_technical_details_1.png)](images/issue/show_technical_details_1.png)
-[![Issue details](images/issue/show_technical_details_2.png)](images/issue/show_technical_details_2.png)
+[![Issue details](images/issues/show_technical_details_1.png)](images/issues/show_technical_details_1.png)
+[![Issue details](images/issues/show_technical_details_2.png)](images/issues/show_technical_details_2.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
 
 Like Scans, Issues can be discussed by allowing users to comment on them.
 
-[![Issue details](images/issue/show_discussion.png)](images/issue/show_discussion.png)
+[![Issue details](images/issues/show_discussion.png)](images/issues/show_discussion.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Verification' href='#Scan-details-Issues-Issue-details-Verification'>Verification</a>
 
@@ -248,7 +248,7 @@ This section shows the manual verification steps one followed to prove that the 
 
 _Only appears when the issue has been reviewed accordingly._
 
-[![Issue details](images/issue/show_verification.png)](images/issue/show_verification.png)
+[![Issue details](images/issues/show_verification.png)](images/issues/show_verification.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Remediation' href='#Scan-details-Issues-Issue-details-Remediation'>Remediation</a>
 
@@ -256,7 +256,7 @@ This section shows the steps one should follow to fix the issue.
 
 _Only appears when the issue has been reviewed accordingly._
 
-[![Issue details](images/issue/show_remediation.png)](images/issue/show_remediation.png)
+[![Issue details](images/issues/show_remediation.png)](images/issues/show_remediation.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Review' href='#Scan-details-Issues-Issue-details-Review'>Review</a>
 
@@ -264,7 +264,7 @@ Allows for some basic review options like marking an issue as fixed, false posit
 
 _This review status will be reflected in the Scan's issues table._
 
-[![Issue details](images/issue/show_review.png)](images/issue/show_review.png)
+[![Issue details](images/issues/show_review.png)](images/issues/show_review.png)
 
 ##### <a id='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
 
@@ -281,12 +281,12 @@ If something doesn't add up, the issues that are suspicious are flagged as untru
 the need for human verification and closer examination.
 
 While the scan is still running untrusted issues will appear to be legitimate:
-[![Issue automatic review](images/issue/show_review_automatic.png)](images/issue/show_review_automatic.png)
+[![Issue automatic review](images/issues/show_review_automatic.png)](images/issues/show_review_automatic.png)
 
 This is because the system cannot have the _full-picture_ until the scan finishes.
 However, once the scan completes the meta-analysis takes place and flags untrusted issues appropriately:
-[![Issue automatic review](images/issue/show_review_automatic2.png)](images/issue/show_review_automatic2.png)
-[![Issue automatic review](images/issue/show_review_automatic3.png)](images/issue/show_review_automatic3.png)
+[![Issue automatic review](images/issues/show_review_automatic2.png)](images/issues/show_review_automatic2.png)
+[![Issue automatic review](images/issues/show_review_automatic3.png)](images/issues/show_review_automatic3.png)
 
 The untrusted issue is shown to be _pending verification_ because, as its remark says:
 
@@ -299,7 +299,7 @@ The untrusted issue is shown to be _pending verification_ because, as its remark
 
 Lists changes to the Issue's review status.
 
-[![Issue details](images/issue/show_timeline.png)](images/issue/show_timeline.png)
+[![Issue details](images/issues/show_timeline.png)](images/issues/show_timeline.png)
 
 ## <a id='Revisions' href='#Revisions'>Revisions</a>
 
@@ -313,7 +313,7 @@ First of all, we need to have a finished scan (a _root_ revision) available whic
 going to repeat, so let's for example say that we start a scan against a given version of
 the company's new killer webapp and place it under the group _Revision demo_:
 
-[![New scan](images/scan/new_root_revision.png)](images/scan/new_root_revision.png)
+[![New scan](images/scans/new_root_revision.png)](images/scans/new_root_revision.png)
 
 (It's good practice to make a copy of the [[Profile]] you plan to use, for that specific webapp,
 if you plan on repeating a scan. That way you'll be able to update things like session cookies
@@ -321,16 +321,16 @@ without interfering with other users/scans who are about to use that same [[Prof
 
 This being the first time the webapp was tested, the scan found a lot of vulnerabilities:
 
-[![New scan](images/scan/show_root_revision.png)](images/scan/show_root_revision.png)
+[![New scan](images/scans/show_root_revision.png)](images/scans/show_root_revision.png)
 
 When we showed those issues to the devs they insisted that the webapp was secure and that
 we scan it again to make sure.
 
 Since the Web interface makes this process easy enough, we didn't put up a fight
 and instead just went with it.
-So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/scan/index_repeat_button.png]]) button.
+So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/scans/index_repeat_button.png]]) button.
 
-[![New scan](images/scan/index_revision_group.png)](images/scan/index_revision_group.png)
+[![New scan](images/scans/index_revision_group.png)](images/scans/index_revision_group.png)
 
 Thankfully, since we're no longer working fresh, earlier revisions can provide us with
 info that we can use to make the job of future revisions easier.
@@ -341,11 +341,11 @@ extend the scope of the crawl or skip it altogether.
 And since we're scanning the same version of the webapp, we know that the sitemap won't
 have changed and we can just use the sitemap of the previous scan and avoid a useless crawl.
 
-[![New revision](images/scan/revison_new_1.png)](images/scan/revison_new_1.png)
+[![New revision](images/scans/revison_new_1.png)](images/scans/revison_new_1.png)
 
 ### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
 
-[![Revision 1 details](images/scan/revison_show_1.png)](images/scan/revison_show_1.png)
+[![Revision 1 details](images/scans/revison_show_1.png)](images/scans/revison_show_1.png)
 
 The screen is quite familiar, the only difference is the _REVISIONS_ menu on the left,
 allowing you to see:
@@ -377,16 +377,16 @@ weren't flukes and that the webapp is indeed vulnerable, they decided to fix the
 
 So, we rescan the webapp just like before to make sure that the issues have been fixed.
 
-[![Revision 2 details](images/scan/revison_show_2.png)](images/scan/revison_show_2.png)
+[![Revision 2 details](images/scans/revison_show_2.png)](images/scans/revison_show_2.png)
 
 Now, again, no new issues have been logged but the previous issues have indeed been fixed!
 
-[![Root revision fixed details](images/scan/revison_show_root_fixed.png)](images/scan/revison_show_root_fixed.png)
+[![Root revision fixed details](images/scans/revison_show_root_fixed.png)](images/scans/revison_show_root_fixed.png)
 
 
 ### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
 
-[![Scan index revisions](images/scan/index_with_revisions.png)](images/scan/index_with_revisions.png)
+[![Scan index revisions](images/scans/index_with_revisions.png)](images/scans/index_with_revisions.png)
 
 As you can see, the revisions are grouped together and are headed by the _overview_ container.
 
