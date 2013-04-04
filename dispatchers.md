@@ -5,6 +5,13 @@ and use to run perform [[Scans]].
 
 ## New
 
+Assuming you want to add a Dispatcher for a given department, you first need to log-in
+to their server and start a Dispatcher:
+
+    arachni_rpcd --address=192.168.0.7 --port=2222
+
+And then use that Dispatcher's info when creating a new one:
+
 [![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
 
 ## View details
