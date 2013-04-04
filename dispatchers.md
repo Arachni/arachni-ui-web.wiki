@@ -3,7 +3,6 @@
 * [New](#New)
 * [Details](#Details)
 * [Index](#Index)
-  * [Global](#Index-Global)
 * [Grid](#Grid)
   * [New](#Grid-New)
   * [Details](#Grid-Details)
