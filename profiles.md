@@ -7,7 +7,12 @@
 This page lists all the available Scan configuration profiles while also separating them in
 categories facilitated by tabs:
 
-* **Yours**: Lists Profiles which you've created.
+* **Yours**: Lists Profiles which you've created which you can:
+  * View details ([[images/shared/buttons/show.png]])
+  * Edit ([[images/shared/buttons/edit.png]])
+  * Copy ([[images/shared/buttons/copy.png]])
+  * Delete ([[images/shared/buttons/delete.png]])
+  * Share ([[images/shared/buttons/share.png]])
 * **Shared**: Profiles created by others and shared with you.
 * **Global**: Lists Profiles which have been set to be globally accessible to every user,
   by their owner.
