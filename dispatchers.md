@@ -1,5 +1,14 @@
 # Dispatchers
 
+* [New](#New)
+* [Details](#details)
+* [Index](#Index)
+  * [Global](#Index-Global)
+ * [Grid](#Grid)
+  * [New](#Grid-New)
+  * [Details](#Grid-Details)
+  * [Index](#Grid-Index)
+
 Dispatchers are servers whose only job is to provide Instances which you then configure
 and use to perform [[Scans]].
 
