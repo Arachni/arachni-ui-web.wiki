@@ -41,3 +41,22 @@ facilitated by tabs:
   are neither yours nor shared with you.
 
 ## Grid
+
+A Grid is comprised by many Dispatchers and can be used to perform super-fast
+[Scans](#New-scan-Advanced-options-Type-High-Performance-grid).
+
+The way this works is by virtually combining the bandwidth pipes of many different Dispatcher
+to perform a single scan. However, for that to work you will need to specify pipe identifiers
+for each grid member and also network them together -- the latter is handled automatically.
+
+To give you a better idea, let's build a fake Grid on `localhost`:
+
+    arachni_rpcd --pipe-id="Pipe 1" --nickname="My first Dispatcher" --port=3333
+    arachni_rpcd --pipe-id="Pipe 2" --nickname="My second Dispatcher" --port=4444 --neighbour=localhost:3333
+    arachni_rpcd --pipe-id="Pipe 3" --nickname="My third Dispatcher" --port=5555 --neighbour=localhost:4444
+
+<em>(For more information, see the Framework wiki page on [Dispatchers](https://github.com/Arachni/arachni/wiki/RPC-server).)</em>
+
+Next, add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
+
+[![Dispatcher new grid](images/dispatchers/new_grid.png)](images/dispatchers/new_grid.png)
