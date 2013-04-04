@@ -36,8 +36,8 @@
 
 ## <a id='New-scan' href='#New-scan'>New</a>
 
-Only a minimal amount of information is required to start a new scan, just the taret URL
-is sufficient as the defaults settings are the most sensible and recomended.
+Only a minimal amount of information is required to start a new scan, just the target URL
+is sufficient as the defaults settings are the most sensible and recommended.
 
 [![New scan](images/scan_new.png)](images/scan_new.png)
 
@@ -290,7 +290,9 @@ However, once the scan completes the meta-analysis takes place and flags untrust
 
 The untrusted issue is shown to be _pending verification_ because, as its remark says:
 
-> This issue was discovered using a timing-attack but the audited page was exhibiting unusually high response times to begin with. This could be an indication that the logged issue is a false positive.
+> This issue was discovered using a timing-attack but the audited page was
+  exhibiting unusually high response times to begin with. This could be an
+  indication that the logged issue is a false positive.
 
 
 #### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
@@ -307,7 +309,7 @@ the root revision).
 
 ### <a id='Revisions-New' href='#Revisions-New'>New</a>
 
-First of all, we need to have a fininished scan (a _root_ revision) available which we're
+First of all, we need to have a finished scan (a _root_ revision) available which we're
 going to repeat, so let's for example say that we start a scan against a given version of
 the company's new killer webapp and place it under the group _Revision demo_:
 
@@ -315,7 +317,7 @@ the company's new killer webapp and place it under the group _Revision demo_:
 
 (It's good practice to make a copy of the [[Profile]] you plan to use, for that specific webapp,
 if you plan on repeating a scan. That way you'll be able to update things like session cookies
-without interferring with other users/scans who are about to use that same [[Profile]].)
+without interfering with other users/scans who are about to use that same [[Profile]].)
 
 This being the first time the webapp was tested, the scan found a lot of vulnerabilities:
 
