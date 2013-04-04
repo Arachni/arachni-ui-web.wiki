@@ -4,7 +4,7 @@
 * [Details](#details)
 * [Index](#Index)
   * [Global](#Index-Global)
- * [Grid](#Grid)
+* [Grid](#Grid)
   * [New](#Grid-New)
   * [Details](#Grid-Details)
   * [Index](#Grid-Index)
