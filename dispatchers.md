@@ -18,7 +18,7 @@ And then use that Dispatcher's info when creating one:
 
 [![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
 
-### Instances
+Shows you basic information about the selected Dispatcher.
 
 ## Index
 
