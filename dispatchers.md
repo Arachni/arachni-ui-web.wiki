@@ -10,7 +10,7 @@ to their server and start a Dispatcher:
 
     arachni_rpcd --address=192.168.0.7 --port=2222
 
-And then use that Dispatcher's info when creating a new one:
+And then use that Dispatcher's info when creating:
 
 [![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
 
