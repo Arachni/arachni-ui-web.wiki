@@ -35,3 +35,5 @@ facilitated by tabs:
   * View details ([[images/shared/buttons/show.png]])
 * **Other's**: Priviledged tab, visible to administrators only, showing all Dispatchers which
   are neither yours nor shared with you.
+
+## Grid
