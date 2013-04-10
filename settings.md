@@ -14,3 +14,7 @@ Scan settings allow you to restrict scans to certain:
 * Amount limits (global and per user).
 
 ## <a id="Profile" href="Profile">Profile</a>
+
+[![Scan settings](images/settings/profile_1.png)](images/settings/profile_1.png)
+[![Scan settings](images/settings/profile_2.png)](images/settings/profile_2.png)
+
