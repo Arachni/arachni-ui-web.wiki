@@ -45,7 +45,7 @@ facilitated by tabs:
 * **Global**: Lists Dispatchers which have been set to be globally accessible to every user,
   by their owner.
   * View details ([[images/shared/buttons/show.png]])
-* **Other's**: Priviledged tab, visible to administrators only, showing all Dispatchers which
+* **Other's**: Privileged tab, visible to administrators only, showing all Dispatchers which
   are neither yours nor shared with you.
 
 ## <a id="Grid" href="#Grid">Grid</a>
