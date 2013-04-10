@@ -16,3 +16,6 @@ or see the list of scans they've started.
 ## <a id="Show" href="#Show">Show</a>
 
 [![Users show](images/users/show.png)](images/users/show.png)
+
+Users can see details of other users to which are privy, like shared scans and Roles; only
+administrators can see user's activities
