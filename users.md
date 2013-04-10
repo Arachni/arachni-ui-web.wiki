@@ -8,7 +8,7 @@
 [![Users index](images/users/index.png)](images/users/index.png)
 
 The index page shows you all available users and some basic information about them.
-All users can see each other but only administrators can edit
+All users can see each other but only administrators can add, edit
 ([![Users edit](images/shared/buttons/edit.png)](images/shared/buttons/edit.png)) or
 delete ([![Users delete](images/shared/buttons/delete.png)](images/shared/buttons/delete.png))
 or see the list of scans they've started.
