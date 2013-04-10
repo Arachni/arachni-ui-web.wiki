@@ -14,3 +14,5 @@ delete ([![Users delete](images/shared/buttons/delete.png)](images/shared/button
 or see the list of scans they've started.
 
 ## <a id="Show" href="#Show">Show</a>
+
+[![Users show](images/users/show.png)](images/users/show.png)
