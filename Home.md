@@ -23,7 +23,7 @@ Allows you to create, manage and share scan configuration profiles.
 ## [[Dispatchers]]
 
 Dispatchers are remote agents which provide you with scanner Instances, those Instances
-are the entities which actually perform the scans.
+are the entities that actually perform the scans.
 
 This page allows you to overview and manage those agents.
 
