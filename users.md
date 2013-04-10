@@ -1,8 +1,8 @@
+# Users
+
 * [Index](#Index)
 * [Show](#Show)
 * [New](#New)
-
-# Users
 
 ## <a id="Index" href="#Index">Index</a>
 
