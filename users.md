@@ -24,3 +24,5 @@ administrators (or a user seeing his own account) can see users' activities
 ## <a id="New" href="#New">New</a>
 
 [![Users new](images/users/new.png)](images/users/new.png)
+
+To create a user you need to fill in some vary basic information and optionally select a role.
