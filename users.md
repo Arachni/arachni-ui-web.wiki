@@ -1,5 +1,6 @@
 * [Index](#Index)
 * [Show](#Show)
+* [New](#New)
 
 # Users
 
@@ -19,3 +20,7 @@ or see the list of scans they've started.
 
 Users can see details of other users to which they are privy, like shared scans and Roles; only
 administrators (or a user seeing his own account) can see users' activities
+
+## <a id="New" href="#New">New</a>
+
+[![Users new](images/users/new.png)](images/users/new.png)
