@@ -7,4 +7,10 @@
 
 [![Scan settings](images/settings/scan.png)](images/settings/scan.png)
 
+Scan settings allow you to restrict scans to certain:
+
+* Distribution types.
+* URL targets -- based on whitelists and blacklists.
+* Amount limits (global and per user).
+
 ## <a id="Profile" href="Profile">Profile</a>
