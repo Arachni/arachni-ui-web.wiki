@@ -18,4 +18,4 @@ or see the list of scans they've started.
 [![Users show](images/users/show.png)](images/users/show.png)
 
 Users can see details of other users to which they are privy, like shared scans and Roles; only
-administrators can see user's activities
+administrators (or a user seeing his own account) can see users' activities
