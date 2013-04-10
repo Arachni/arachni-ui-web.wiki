@@ -1,8 +1,10 @@
 Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interface](https://github.com/Arachni/arachni-ui-web)!
 
+## Sections
+
 Each section of the web interface is documented individually:
 
-## [[Home | Dashboard]]
+### [[Home | Dashboard]]
 
 The Home page serves as a very simple dashboard showing you a basic graph
 with the progression of issues discovered per scan.
@@ -11,28 +13,28 @@ It also shows notifications about things you're involved in (like scans,
 issues, profiles etc.) as well as a list with your own activities to help jog
 your memory.
 
-## [[Scans]]
+### [[Scans]]
 
 Allows you to start and manage scans, overview the status/progress of active ones and
 review finished ones. It also lets you share scans with other users and groups.
 
-## [[Profiles]]
+### [[Profiles]]
 
 Allows you to create, manage and share scan configuration profiles.
 
-## [[Dispatchers]]
+### [[Dispatchers]]
 
 Dispatchers are remote agents which provide you with scanner Instances, those Instances
 are the entities that actually perform the scans.
 
 This page allows you to overview and manage those agents.
 
-## [[Users]]
+### [[Users]]
 
 Allows you to see your fellow users and even manage them, provided you've got the required
 permissions.
 
-## [[Settings]]
+### [[Settings]]
 
 Allows you to tweak the available options of the interface, mainly enforcing
 restrictions on what/how scans can be performed.
