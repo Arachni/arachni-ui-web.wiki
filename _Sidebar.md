@@ -1,7 +1,7 @@
 **Pages** <small>[<a href="wiki/_pages">all</a>]</small>
 
 * [[Home]]
-    * Sections
+    * Interface
         * [[Home | Dashboard]]
         * [[Scans]]
         * [[Profiles]]
