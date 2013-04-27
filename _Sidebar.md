@@ -1,7 +1,5 @@
 **Pages** <small>[<a href="wiki/_pages">all</a>]</small>
 
--------------
-
 * [[Home]]
     * Sections
         * [[Home | Dashboard]]
@@ -11,6 +9,6 @@
         * [[Users]]
         * [[Settings]]
 
-<br/>
-Can't find what you're looking for? Why not have a look at the [support portal](http://support.arachni-scanner.com)?
+<hr/>
 
+Can't find what you're looking for? Why not have a look at the [support portal](http://support.arachni-scanner.com)?
