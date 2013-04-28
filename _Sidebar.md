@@ -1,13 +1,12 @@
 **Pages** <small>[<a href="wiki/_pages">all</a>]</small>
 
-* [[Home]]
-    * Interface
-        * [[Home | Dashboard]]
-        * [[Scans]]
-        * [[Profiles]]
-        * [[Dispatchers]]
-        * [[Users]]
-        * [[Settings]]
+* Interface
+    * [[Home | Dashboard]]
+    * [[Scans]]
+    * [[Profiles]]
+    * [[Dispatchers]]
+    * [[Users]]
+    * [[Settings]]
 
 <hr/>
 
