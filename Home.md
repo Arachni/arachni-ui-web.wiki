@@ -1,5 +1,12 @@
 Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interface](https://github.com/Arachni/arachni-ui-web)!
 
+## Default credentials
+
+If you're downloaded one of the packages the default credentials can be found in the
+included `README` file.
+
+If you're working with the source code the credentials can be found in `db/seeds.rb`.
+
 ## Interface
 
 Each section of the web interface is documented individually:
