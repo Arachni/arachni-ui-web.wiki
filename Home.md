@@ -1,5 +1,12 @@
 Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interface](https://github.com/Arachni/arachni-ui-web)!
 
+## Setup
+
+### [[Database]]
+
+Instructions for configuring Arachni to work with an external Postgres database server
+or switching back to the default SQLite3 setup.
+
 ## Interface
 
 Each section of the web interface is documented individually:
