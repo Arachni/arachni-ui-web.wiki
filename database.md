@@ -1,6 +1,6 @@
 # Database
 
-The web interface is a Ruby-on-Rails application and uses the same configuration, with
+The web interface is a Ruby-on-Rails application and uses the same configuration system, with
 the database configuration file located at `system/arachni-ui-web/config/database.yml`
 
 _(All instructions assume that the user is working from the package's directory.)_
