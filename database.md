@@ -20,5 +20,5 @@ To use PostgreSQL as your database you should:
 * Rename `system/arachni-ui-web/config/database.yml.pgsql` to
 `system/arachni-ui-web/config/database.yml`.
 * Update the configuration file settings with the appropriate credentials.
-* Run `./bin/arachni_web_task rake db:migrate` to setup the database.
+* Run `./bin/arachni_web_task db:setup` to setup the database.
 
