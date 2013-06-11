@@ -4,7 +4,7 @@ Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interfa
 
 ### [[Database]]
 
-Instructions for configuring Arachni to work with an external Postgres database server
+Instructions for configuring the interface to work with an external Postgres database server
 or switching back to the default SQLite3 setup.
 
 ## Interface
