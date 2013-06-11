@@ -1,5 +1,7 @@
 **Pages** <small>[<a href="wiki/_pages">all</a>]</small>
 
+* Setup
+    * [[Database]]
 * Interface
     * [[Home | Dashboard]]
     * [[Scans]]
