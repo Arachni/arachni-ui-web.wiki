@@ -7,6 +7,11 @@ Welcome to the wiki of [Arachni](http://arachni-scanner.com)'s [Web User Interfa
 Instructions for configuring the interface to work with an external Postgres database server
 or switching back to the default SQLite3 setup.
 
+## [[Upgrading]]
+
+Instructions for upgrading to a new version of Arachni and importing existing data and configuration
+to the new package.
+
 ## Interface
 
 Each section of the web interface is documented individually:
