@@ -2,6 +2,7 @@
 
 * Setup
     * [[Database]]
+* [[Upgrading]]
 * Interface
     * [[Home | Dashboard]]
     * [[Scans]]
