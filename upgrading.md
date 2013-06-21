@@ -1,7 +1,7 @@
 # Upgrading
 
-By default, the packages include (and use) a SQLite3 database thus rendering them
-portable and keeping them compartmentalized. This means that there is no per-user or system-wide
+By default, the packages include (and use) a SQLite3 database thus rendering them portable
+and keeping them compartmentalized. This, however, means that there is no per-user or system-wide
 place where a database and configuration can be found and thus result in easier migration
 between versions.
 
