@@ -82,7 +82,7 @@ any assisting services to be available in order to perform a scan.
 
 _For this, you will need a [[Dispatcher | Dispatchers ]] to be available._
 
-[![Direct Type advanced options](images/scans/new_advanced_options_type_remote.png)](images/scans/new_advanced_options_type_remote.png)
+[![Remote Type advanced options](images/scans/new_advanced_options_type_remote.png)](images/scans/new_advanced_options_type_remote.png)
 
 When specifying a Dispatcher, the scanner Instance will be provided by it and the scan will run/originate
 from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
@@ -90,15 +90,15 @@ machines and distribute the workload of many scans across them.
 
 ###### <a id='New-scan-Advanced-options-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Type-Remote-Load-balance'>Load balance</a>
 
-[![Direct Type advanced options](images/scans/new_advanced_options_type_remote_load_balance.png)](images/scans/new_advanced_options_type_remote_load_balance.png)
+[![Remote load-balance Type advanced options](images/scans/new_advanced_options_type_remote_load_balance.png)](images/scans/new_advanced_options_type_remote_load_balance.png)
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
 ##### <a id='New-scan-Advanced-options-Type-Grid' href='#New-scan-Advanced-options-Type-Grid'>Grid</a>
 
-_For this, you will need a grid of  [[Dispatchers]] to be available._
+_For this, you will need a grid of[[Dispatchers]] to be available._
 
-[![Direct Type advanced options](images/scans/new_advanced_options_type_high_performance_grid.png)](images/scans/new_advanced_options_type_high_performance_grid.png)
+[![Grid Type advanced options](images/scans/new_advanced_options_type_high_performance_grid.png)](images/scans/new_advanced_options_type_high_performance_grid.png)
 
 As the highlighted text says:
 
