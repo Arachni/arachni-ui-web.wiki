@@ -97,7 +97,7 @@ This option will assign the Scan to the least burdened available Dispatcher auto
 
 ##### <a id='New-scan-Advanced-options-Type-High-Performance-grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
 
-_For this, you will need a grid of  [[Dispatchers | Dispatcher]] to be available._
+_For this, you will need a grid of  [[Dispatchers]] to be available._
 
 [![Direct Type advanced options](images/scans/new_advanced_options_type_high_performance_grid.png)](images/scans/new_advanced_options_type_high_performance_grid.png)
 
