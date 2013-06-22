@@ -46,8 +46,8 @@ is sufficient as the defaults settings are the most sensible and recommended.
 The default way a scan is performed goes something like this:
 
 * The Web UI spawns an RPC Instance on the machine on which it runs.
-* It configures that Instance according to the data you've provided via the _New scans_ form and starts
-  the scan.
+* It configures that Instance according to the data you've provided via the _New scan_
+  form and starts the scan.
 * It checks up on all running scans at regular intervals.
 
 However, this is not the only way to perform a scan. Arachni has a very distributed nature and that
