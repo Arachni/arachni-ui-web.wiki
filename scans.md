@@ -81,7 +81,7 @@ any assisting services to be available in order to perform a scan.
 
 ##### <a id='New-scan-Advanced-options-Type-Remote' href='#New-scan-Advanced-options-Type-Remote'>Remote</a>
 
-_For this, you will need a [[Dispatcher]] to be available._
+_For this, you will need a [[Dispatcher | Dispatchers ]] to be available._
 
 [![Direct Type advanced options](images/scans/new_advanced_options_type_remote.png)](images/scans/new_advanced_options_type_remote.png)
 
