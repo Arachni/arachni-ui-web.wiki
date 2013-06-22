@@ -7,8 +7,7 @@
           * [Direct](#New-scan-Advanced-options-Type-Direct)
           * [Remote](#New-scan-Advanced-options-Type-Remote)
               * [Load balance](#New-scan-Advanced-options-Type-Remote-Load-balance)
-          * [High-Performance Grid](#New-scan-Advanced-options-Type-High-Performance-grid)
-              * [Load balance](#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance)
+          * [Grid](#New-scan-Advanced-options-Type-Grid)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -95,7 +94,7 @@ machines and distribute the workload of many scans across them.
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
-##### <a id='New-scan-Advanced-options-Type-High-Performance-grid' href='#New-scan-Advanced-options-Type-High-Performance-grid'>High-Performance Grid</a>
+##### <a id='New-scan-Advanced-options-Type-Grid' href='#New-scan-Advanced-options-Type-Grid'>Grid</a>
 
 _For this, you will need a grid of  [[Dispatchers]] to be available._
 
@@ -113,12 +112,6 @@ used for the scan.
 
 You have the option of selecting the master Dispatcher (which will provide the _Master_ Instance);
 however, the rest of the instances will be selected on a load-balancing basis from other Grid Dispatchers.
-
-###### <a id='New-scan-Advanced-options-Type-High-Performance-grid-Load-balance' href='#New-scan-Advanced-options-Type-High-Performance-grid-Load-balance'>Load balance</a>
-
-[![Direct Type advanced options](images/scans/new_advanced_options_type_high_performance_grid_load_balancing.png)](images/scans/new_advanced_options_type_high_performance_grid_load_balancing.png)
-
-The _Load balance_ option picks the least burdened Dispatcher to provide the _Master_ Instance.
 
 ## <a id='Index' href='#Index'>Index</a>
 
