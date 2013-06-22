@@ -98,7 +98,7 @@ This option will assign the Scan to the least burdened available Dispatcher auto
 
 _For this, you will need a grid of [[Dispatchers]] to be available._
 
-[![Grid Type advanced options](images/scans/new_advanced_options_type_high_performance_grid.png)](images/scans/new_advanced_options_type_high_performance_grid.png)
+[![Grid Type advanced options](images/scans/new_advanced_options_type_grid.png)](images/scans/new_advanced_options_type_grid.png)
 
 As the highlighted text says:
 
