@@ -16,8 +16,8 @@ or switching back to the default SQLite3 setup.
 
 ## [[Upgrading]]
 
-Instructions for upgrading to a new version of Arachni and importing existing data and configuration
-to the new package.
+Instructions for upgrading to a newer version of Arachni and importing existing data and
+configuration to the new package.
 
 ## Interface
 
