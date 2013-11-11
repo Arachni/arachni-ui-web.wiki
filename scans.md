@@ -3,12 +3,12 @@
 * [New](#New-scan)
   * [Advanced options](#New-scan-Advanced-options)
       * [Distribution](#New-scan-Advanced-options-Distribution)
-        * [Instance count](#New-scan-Advanced-options-Distribution-Instance-count)
-        * [Type](#New-scan-Advanced-options-Distribution-Type)
-            * [Direct](#New-scan-Advanced-options-Distribution-Type-Direct)
-            * [Remote](#New-scan-Advanced-options-Distribution-Type-Remote)
-                * [Load balance](#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance)
-            * [Grid](#New-scan-Advanced-options-Distribution-Type-Grid)
+          * [Instance count](#New-scan-Advanced-options-Distribution-Instance-count)
+          * [Type](#New-scan-Advanced-options-Distribution-Type)
+              * [Direct](#New-scan-Advanced-options-Distribution-Type-Direct)
+              * [Remote](#New-scan-Advanced-options-Distribution-Type-Remote)
+                  * [Load balance](#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance)
+              * [Grid](#New-scan-Advanced-options-Distribution-Type-Grid)
       * [Scheduling](#New-scan-Advanced-options-Scheduling)
 * [Index](#Index)
   * [Tables](#Index-Tables)
@@ -56,7 +56,9 @@ allows you a few more interesting deployment options.
 
 [![New scan advanced options](images/scans/new_advanced_options_distribution.png)](images/scans/new_advanced_options_distribution.png)
 
-#### <a id='New-scan-Advanced-options-Distribution-Instance-count' href='#New-scan-Advanced-options-Distribution-Instance-count'>Instance count</a>
+#### <a id='New-scan-Advanced-options-Distribution' href='#New-scan-Advanced-options-Distribution'>Distribution</a>
+
+##### <a id='New-scan-Advanced-options-Distribution-Instance-count' href='#New-scan-Advanced-options-Distribution-Instance-count'>Instance count</a>
 
 [![Instance count advanced options](images/scans/new_advanced_options_distribution_instance_count.png)](images/scans/new_advanced_options_distribution_instance_count.png)
 
@@ -67,12 +69,12 @@ your machine's resources (like CPU cores and network bandwidth) and thus result 
 However, high-performance distribution is still an **experimental** feature and can lead to
 stability issues and/or decreased scan coverage.
 
-#### <a id='New-scan-Advanced-options-Distribution-Type' href='#New-scan-Advanced-options-Distribution-Type'>Type</a>
+##### <a id='New-scan-Advanced-options-Distribution-Type' href='#New-scan-Advanced-options-Distribution-Type'>Type</a>
 
 Scan Types control how the Scan workload is to be distributed, with the default being the
 [Direct](#New-scan-Advanced-options-Type-Direct) one.
 
-##### <a id='New-scan-Advanced-options-Distribution-Type-Direct' href='#New-scan-Advanced-options-Distribution-Type-Direct'>Direct</a>
+###### <a id='New-scan-Advanced-options-Distribution-Type-Direct' href='#New-scan-Advanced-options-Distribution-Type-Direct'>Direct</a>
 
 [![Type advanced options](images/scans/new_advanced_options_distribution_type_direct.png)](images/scans/new_advanced_options_distribution_type_direct.png)
 
@@ -80,7 +82,7 @@ The Direct scan type tells the WebUI to spawn a scanner Instance on the machine 
 and use it to perform the scan. This is the **default** and simplest type as it doesn't need
 any assisting services to be available in order to perform a scan.
 
-##### <a id='New-scan-Advanced-options-Distribution-Type-Remote' href='#New-scan-Advanced-options-Distribution-Type-Remote'>Remote</a>
+###### <a id='New-scan-Advanced-options-Distribution-Type-Remote' href='#New-scan-Advanced-options-Distribution-Type-Remote'>Remote</a>
 
 _For this, you will need a [[Dispatcher | Dispatchers ]] to be available._
 
@@ -90,13 +92,13 @@ When specifying a Dispatcher, the scanner Instance will be provided by it and th
 from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
 machines and distribute the workload of many scans across them.
 
-###### <a id='New-scan-Advanced-options-Distribution-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance'>Load balance</a>
+####### <a id='New-scan-Advanced-options-Distribution-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance'>Load balance</a>
 
 [![Remote load-balance Type advanced options](images/scans/new_advanced_options_distribution_type_remote_load_balance.png)](images/scans/new_advanced_options_distribution_type_remote_load_balance.png)
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
-##### <a id='New-scan-Advanced-options-Distribution-Type-Grid' href='#New-scan-Advanced-options-Distribution-Type-Grid'>Grid</a>
+###### <a id='New-scan-Advanced-options-Distribution-Type-Grid' href='#New-scan-Advanced-options-Distribution-Type-Grid'>Grid</a>
 
 _For this, you will need a grid of [[Dispatchers]] to be available._
 
