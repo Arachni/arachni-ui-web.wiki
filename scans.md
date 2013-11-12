@@ -123,6 +123,12 @@ The scheduling options allow you to configure a scan to be performed at a later 
 
 ##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
 
+This option determines the start datetime of the scan and expects the value to be in the form of:
+
+    hour:minute day/month/year
+
+_Please pay special attention to the [timezone | Settings] of the system._
+
 ##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
 
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Every' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
