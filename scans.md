@@ -131,9 +131,15 @@ _Please pay special attention to the [[timezone | Settings]] of the system._
 
 ##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
 
+The _Recurring_ options allow you to configure the frequency of the scan.
+
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Every' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
 
+Allows for a simple way of setting the intervals between scans.
+
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-After' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
+
+Determines whether or not the specified interval should be applied to the finish-time of the previous scan or its start-time.
 
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
 
