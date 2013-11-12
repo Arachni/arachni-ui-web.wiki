@@ -121,6 +121,8 @@ This results in automatic load-balancing of scans and their workload amongst a n
 
 The scheduling options allow you to configure a scan to be performed at a later time/date and its frequency.
 
+[![New scan advanced options](images/scans/new_advanced_options_scheduling.png)](images/scans/new_advanced_options_scheduling.png)
+
 ##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
 
 This option determines the start datetime of the scan and expects the value to be in the form of:
