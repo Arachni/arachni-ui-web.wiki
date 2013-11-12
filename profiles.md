@@ -8,7 +8,7 @@
 
 [![Profile importing](images/profiles/import.png)](images/profiles/import.png)
 
-The _Import profile_ dialog allows you to import an exported Profile to the sytstem.
+The _Import profile_ dialog allows you to import an exported Profile into the sytstem.
 
 ## <a id='Index' href='#Index'>Index</a>
 
