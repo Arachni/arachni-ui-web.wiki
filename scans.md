@@ -151,6 +151,7 @@ _Please note, if a running scan's operation overlaps with its next scheduled occ
 
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
 
+Allows you to use sitemaps of previous scan revisions to avoid a fresh crawl or use them as seeds to jump start the next one.
 
 ## <a id='Index' href='#Index'>Index</a>
 
