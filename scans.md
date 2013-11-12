@@ -119,6 +119,8 @@ This results in automatic load-balancing of scans and their workload amongst a n
 
 #### <a id='New-scan-Advanced-options-Scheduling' href='#New-scan-Advanced-options-Scheduling'>Scheduling</a>
 
+The scheduling options allow you to configure a scan to be performed at a later time/date as well as recurrence options.
+
 ##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
 
 ##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
