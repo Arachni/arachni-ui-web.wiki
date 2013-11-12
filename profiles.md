@@ -8,7 +8,7 @@
 
 [![Profile importing](images/profiles/import.png)](images/profiles/import.png)
 
-The _Import profile_ dialog allows you to import an exported Profile into the sytstem.
+The _Import profile_ dialog allows you to import an exported Profile into the system and also gives you a chance to perform last minute changes before saving it.
 
 ## <a id='Index' href='#Index'>Index</a>
 
