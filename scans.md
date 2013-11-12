@@ -127,7 +127,7 @@ This option determines the start datetime of the scan and expects the value to b
 
     hour:minute day/month/year
 
-_Please pay special attention to the [timezone | Settings] of the system._
+_Please pay special attention to the [[timezone | Settings]] of the system._
 
 ##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
 
