@@ -10,6 +10,11 @@
                   * [Load balance](#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance)
               * [Grid](#New-scan-Advanced-options-Distribution-Type-Grid)
       * [Scheduling](#New-scan-Advanced-options-Scheduling)
+          * [Start at](#New-scan-Advanced-options-Scheduling-Start-at)
+          * [Recurring](#New-scan-Advanced-options-Scheduling-Recurring)
+              * [Every](#New-scan-Advanced-options-Scheduling-Recurring-Every)
+              * [After](#New-scan-Advanced-options-Scheduling-Recurring-After)
+              * [Revision sitemaps](#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps)
 * [Index](#Index)
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
@@ -111,6 +116,19 @@ As the highlighted text says:
 >  If the scan is configured to use more than 1 Instance, all Instances will be load-balanced across the Grid as well. 
 
 This results in automatic load-balancing of scans and their workload amongst a network of Dispatchers.
+
+#### <a id='New-scan-Advanced-options-Scheduling' href='#New-scan-Advanced-options-Scheduling'>Scheduling</a>
+
+##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
+
+##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
+
+###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
+
+###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
+
+###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
+
 
 ## <a id='Index' href='#Index'>Index</a>
 
