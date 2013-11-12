@@ -141,6 +141,14 @@ Allows for a simple way of setting the intervals between scans.
 
 Determines whether or not the specified interval should be applied to the finish-time of the previous scan or its start-time.
 
+For example, if you wish for a scan to be performed every Monday at 6pm (and the next Monday is on 11/11/2013) you should configure the scheduling options thusly:
+
+* Start at: 18:00 11/11/2013
+* Every: 7 days
+* After: Start time
+
+_Please note, if a running scan's operation overlaps with its next scheduled occurrence, that occurrence will be skipped._
+
 ###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
 
 
