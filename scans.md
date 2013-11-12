@@ -121,13 +121,13 @@ This results in automatic load-balancing of scans and their workload amongst a n
 
 ##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
 
-##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
+##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
 
-###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
+###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Every' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
 
-###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
+###### <a id='New-scan-Advanced-options-Scheduling-Recurring-After' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
 
-###### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
+###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
 
 
 ## <a id='Index' href='#Index'>Index</a>
