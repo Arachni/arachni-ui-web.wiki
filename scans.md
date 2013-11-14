@@ -216,6 +216,9 @@ The schedule screen allows you to see the scans which have been [scheduled](#New
 
 ### <a id='Schedule-Table' href='#Schedule-Table'>Table</a>
 
+The schedule table lists scheduled scans and gives you information about when each scan will start and
+how frquently it will be performed, if it's a recurring one.
+
 [![Schedule table](images/scans/schedule_table.png)](images/scans/schedule_table.png)
 
 ### <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
