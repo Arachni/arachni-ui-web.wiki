@@ -233,6 +233,8 @@ scheduled based on the configured interval (1 minute in this case):
 
 [![Schedule table](images/scans/schedule_scan_details_revision.png)](images/scans/schedule_scan_details_revision.png)
 
+[![Schedule table](images/scans/schedule_scan_details_revision_2.png)](images/scans/schedule_scan_details_revision_2.png)
+
 ## <a id='Scan-details' href='#Scan-details'>Details</a>
 
 ### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
