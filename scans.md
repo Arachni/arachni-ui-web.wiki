@@ -392,7 +392,7 @@ we scan it again to make sure.
 
 Since the Web interface makes this process easy enough, we didn't put up a fight
 and instead just went with it.
-So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/scans/index_repeat_button.png]]) button.
+So we went to the [Scans index](#Index-Tables) and hit the _repeat_ ([[images/shared/buttons/repeat.png]]) button.
 
 [![New scan](images/scans/index_revision_group.png)](images/scans/index_revision_group.png)
 
