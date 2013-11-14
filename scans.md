@@ -19,6 +19,9 @@
   * [Tables](#Index-Tables)
   * [Groups](#Index-Groups)
       * [Filtering](#Index-Groups-Filtering)
+* [Schedule](#Schedule)
+  * [Table](#Schedule-Table)
+  * [Details](#Schedule-Details)
 * [Details](#Scan-details)
   * [Views](#Scan-details-Views)
       * [Default](#Scan-details-Views-Default)
@@ -206,6 +209,10 @@ Like Scans, Groups are divided in 3 categories:
 [![Selected scan group](images/scans/index_group_show.png)](images/scans/index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
+
+## <a id='Schedule' href='#Schedule'>Schedule</a>
+## <a id='Schedule-Table' href='#Schedule-Table'>Table</a>
+## <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
 
 ## <a id='Scan-details' href='#Scan-details'>Details</a>
 
