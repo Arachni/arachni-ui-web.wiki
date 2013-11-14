@@ -211,8 +211,14 @@ Like Scans, Groups are divided in 3 categories:
 Selecting a group filters which scans appear on the tables.
 
 ## <a id='Schedule' href='#Schedule'>Schedule</a>
-## <a id='Schedule-Table' href='#Schedule-Table'>Table</a>
-## <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
+
+The schedule screen allows you to see the scans which have been [scheduled](#New-scan-Advanced-options-Scheduling) for later and lets youedit their configuration.
+
+### <a id='Schedule-Table' href='#Schedule-Table'>Table</a>
+
+[![Schedule table](images/scans/schedule_table.png)](images/scans/schedule_table.png)
+
+### <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
 
 ## <a id='Scan-details' href='#Scan-details'>Details</a>
 
