@@ -223,6 +223,11 @@ how frquently it will be performed, if it's a recurring one.
 
 ### <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
 
+The scan screen will show you the time the scan is scheduled to start instead of the familiar progress
+information.
+
+[![Schedule table](images/scans/schedule_scan_details.png)](images/scans/schedule_scan_details.png)
+
 ## <a id='Scan-details' href='#Scan-details'>Details</a>
 
 ### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
