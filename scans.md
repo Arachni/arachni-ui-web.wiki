@@ -274,7 +274,10 @@ information about them.
 
 To make it easier to shift through the data, issues are color-coded and sorted by severity and
 grouped by type. In addition, _High_ and _Medium_ severity issue types are expanded by default
-while _Low_ and _Information_ severity ones will initialize be displayed collapsed.
+while _Low_ and _Information_ severity ones will initialy be displayed as collapsed.
+
+To change group visibility and quickly navigate to each issue type you can use the controls to
+the left of the table.
 
 For detailed information about each issue you'll have to click on the blue button on the left
 of the displayed URL.
