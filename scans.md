@@ -272,8 +272,12 @@ visibility status (as with the comments above) using the controls on the left.
 The issues table shows you what issues the scan has found thus far, along with some basic
 information about them.
 
-For more details you'll have to click on an issue's name, for a brief description you can
-click on a table row and it will expand revealing the issue's description.
+To make it easier to shift through the data, issues are color-coded and sorted by severity and
+grouped by type. In addition, _High_ and _Medium_ severity issue types are expanded by default
+while _Low_ and _Information_ severity ones will initialize be displayed collapsed.
+
+For detailed information about each issue you'll have to click on the blue button on the left
+of the displayed URL.
 
 To make issue reviews easier, the issues table is separated into categories based on the
 review status of the issues it lists. As usual, the categories are presented as tabs:
