@@ -450,7 +450,7 @@ So, we rescan the webapp just like before to make sure that the issues have been
 
 [![Revision 2 details](images/scans/revison_show_2.png)](images/scans/revison_show_2.png)
 
-Now, again, no new issues have been logged but the previous issues have indeed been fixed!
+Now, again, no new issues have been logged but some of the previous issues have indeed been fixed!
 
 [![Root revision fixed details](images/scans/revison_show_root_fixed.png)](images/scans/revison_show_root_fixed.png)
 
