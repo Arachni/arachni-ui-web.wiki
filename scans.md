@@ -267,7 +267,7 @@ visibility status (as with the comments above) using the controls on the left.
 
 ### <a id='Scan-details-Issues' href='#Scan-details-Issues'>Issues</a>
 
-[![Issues](images/issues/table.png)](images/images/issues/table.png)
+[![Issues](images/issues/table.png)](images/issues/table.png)
 
 The issues table shows you what issues the scan has found thus far, along with some basic
 information about them.
