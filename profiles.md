@@ -1,6 +1,7 @@
 # Profiles
 
 * [Import](#Import)
+* [Export](#Export)
 * [Index](#Index)
   * [Global](#Index-Global)
 
@@ -9,6 +10,15 @@
 [![Profile importing](images/profiles/import.png)](images/profiles/import.png)
 
 The _Import profile_ dialog allows you to import an exported Profile into the system and also gives you a chance to perform last minute changes before saving it.
+
+## <a id='Export' href='#Export'>Export</a>
+
+[![Profile exporting](images/profiles/exporting.png)](images/profiles/export.png)
+
+The profile exporting dropdown allows you to export the selected Profile in plaintext YAML and JSON formats,
+ready to be stored in the Configuration Management System of your choice.
+
+In addition, the exported YAML format can also be used with the command-line scanner utility.
 
 ## <a id='Index' href='#Index'>Index</a>
 
