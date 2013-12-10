@@ -13,7 +13,7 @@ The _Import profile_ dialog allows you to import an exported Profile into the sy
 
 ## <a id='Export' href='#Export'>Export</a>
 
-[![Profile exporting](images/profiles/exporting.png)](images/profiles/export.png)
+[![Profile exporting](images/profiles/export.png)](images/profiles/export.png)
 
 The profile exporting dropdown allows you to export the selected Profile in plaintext YAML and JSON formats,
 ready to be stored in the Configuration Management System of your choice.
