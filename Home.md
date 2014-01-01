@@ -7,6 +7,16 @@ included `README` file.
 
 If you're working with the source code, the credentials can be found in `db/seeds.rb`.
 
+**Administrator account**
+
+E-mail: admin@admin.admin<br/>
+Password: adminisrator
+
+**Regular user account**
+
+E-mail: user@user.user<br/>
+Password: regular_user
+
 ## Setup
 
 ### [[Database]]
