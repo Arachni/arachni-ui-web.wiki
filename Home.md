@@ -10,7 +10,7 @@ If you're working with the source code, the credentials can be found in `db/seed
 **Administrator account**
 
 E-mail: `admin@admin.admin`<br/>
-Password: `adminisrator`
+Password: `administrator`
 
 **Regular user account**
 
