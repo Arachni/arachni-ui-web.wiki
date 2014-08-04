@@ -228,7 +228,7 @@ information.
 [![Schedule table](images/scans/schedule_scan_details.png)](images/scans/schedule_scan_details.png)
 
 Since this scan was configured to be recurring, once the current scan has finished the next one is
-scheduled based on the configured interval (1 minute in this case):
+scheduled based on the configured interval (5 minutes in this case):
 
 [![Schedule table](images/scans/schedule_scan_details_revision.png)](images/scans/schedule_scan_details_revision.png)
 
