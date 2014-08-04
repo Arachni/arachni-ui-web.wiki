@@ -245,7 +245,7 @@ info you feel more comfortable with.
 
 [![Scan details](images/scans/show.png)](images/scans/show.png)
 
-The default view consists of the progress bar, some controls, scan statistics and the issues table.
+The default view consists of scan controls, statistics and the issues table.
 
 #### <a id='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
 
