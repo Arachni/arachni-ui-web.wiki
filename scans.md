@@ -305,6 +305,7 @@ This section shows exactly what its title suggests.
 
 [![Issue details](images/issues/show_technical_details_1.png)](images/issues/show_technical_details_1.png)
 [![Issue details](images/issues/show_technical_details_2.png)](images/issues/show_technical_details_2.png)
+[![Issue details](images/issues/show_technical_details_3.png)](images/issues/show_technical_details_3.png)
 
 #### <a id='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
 
