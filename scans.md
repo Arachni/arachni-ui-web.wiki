@@ -177,8 +177,6 @@ The scan tables are categorized in tabs:
   * Pause/Resume ([[images/shared/buttons/pause.png]]/[[images/shared/buttons/resume.png]])
   * Stop ([[images/shared/buttons/stop.png]])
   * Suspend ([[images/shared/buttons/suspend.png]])
-  * Update group memberships ([[images/shared/buttons/groups.png]])
-  * Share ([[images/shared/buttons/share.png]])
   * Delete ([[images/shared/buttons/delete.png]])
 * **Shared**: These are scans which are owned by someone else and their owner
     decided to shared them with you.
