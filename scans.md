@@ -176,6 +176,7 @@ The scan tables are categorized in tabs:
     ([[images/shared/buttons/repeat.png]]).
   * Pause/Resume ([[images/shared/buttons/pause.png]]/[[images/shared/buttons/resume.png]])
   * Stop ([[images/shared/buttons/stop.png]])
+  * Suspend ([[images/shared/buttons/suspend.png]])
   * Update group memberships ([[images/shared/buttons/groups.png]])
   * Share ([[images/shared/buttons/share.png]])
   * Delete ([[images/shared/buttons/delete.png]])
