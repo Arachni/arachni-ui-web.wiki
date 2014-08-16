@@ -43,7 +43,7 @@
           * [Automatic review](#Revisions-Details-Issues-Automatic-review)
   * [Index](#Revisions-Index)
 
-## <a id='New-scan' href='#New-scan'>New</a>
+## <a name='New-scan' href='#New-scan'>New</a>
 
 Only a minimal amount of information is required to start a new scan, just the target URL
 is sufficient as the defaults settings are the most sensible and recommended.
