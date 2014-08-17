@@ -5,13 +5,13 @@
 * [Index](#Index)
   * [Global](#Index-Global)
 
-## <a id='Import' href='#Import'>Import</a>
+## <a name='Import' href='#Import'>Import</a>
 
 [![Profile importing](images/profiles/import.png)](images/profiles/import.png)
 
 The _Import profile_ dialog allows you to import an exported Profile into the system and also gives you a chance to perform last minute changes before saving it.
 
-## <a id='Export' href='#Export'>Export</a>
+## <a name='Export' href='#Export'>Export</a>
 
 [![Profile exporting](images/profiles/export.png)](images/profiles/export.png)
 
@@ -20,7 +20,7 @@ ready to be stored in the Configuration Management System of your choice.
 
 In addition, the exported YAML format can also be used with the command-line scanner utility.
 
-## <a id='Index' href='#Index'>Index</a>
+## <a name='Index' href='#Index'>Index</a>
 
 [![Profile index](images/profiles/index.png)](images/profiles/index.png)
 
@@ -46,7 +46,7 @@ categories facilitated by tabs:
 * **Other's**: Privileged tab, visible to administrators only, showing all Profiles which
   are neither yours nor shared with you.
 
-### <a id='Index-Global' href='#Index-Global'>Global</a>
+### <a name='Index-Global' href='#Index-Global'>Global</a>
 
 [![Profile index](images/profiles/index_global.png)](images/profiles/index_global.png)
 

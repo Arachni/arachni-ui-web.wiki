@@ -4,7 +4,7 @@
 * [Show](#Show)
 * [New](#New)
 
-## <a id="Index" href="#Index">Index</a>
+## <a name="Index" href="#Index">Index</a>
 
 [![Users index](images/users/index.png)](images/users/index.png)
 
@@ -14,14 +14,14 @@ All users can see each other but only administrators can add, edit
 delete ([![Users delete](images/shared/buttons/delete.png)](images/shared/buttons/delete.png))
 or see the list of scans they've started.
 
-## <a id="Show" href="#Show">Show</a>
+## <a name="Show" href="#Show">Show</a>
 
 [![Users show](images/users/show.png)](images/users/show.png)
 
 Users can see details of other users to which they are privy, like shared scans and Roles; only
 administrators (or a user seeing his own account) can see users' activities
 
-## <a id="New" href="#New">New</a>
+## <a name="New" href="#New">New</a>
 
 [![Users new](images/users/new.png)](images/users/new.png)
 

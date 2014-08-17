@@ -43,14 +43,14 @@
           * [Automatic review](#Revisions-Details-Issues-Automatic-review)
   * [Index](#Revisions-Index)
 
-## <a id='New-scan' href='#New-scan'>New</a>
+## <a name='New-scan' href='#New-scan'>New</a>
 
 Only a minimal amount of information is required to start a new scan, just the target URL
 is sufficient as the defaults settings are the most sensible and recommended.
 
 [![New scan](images/scans/new.png)](images/scans/new.png)
 
-### <a id='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
+### <a name='New-scan-Advanced-options' href='#New-scan-Advanced-options'>Advanced options</a>
 
 The default way a scan is performed goes something like this:
 
@@ -64,9 +64,9 @@ allows you a few more interesting deployment options.
 
 [![New scan advanced options](images/scans/new_advanced_options_distribution.png)](images/scans/new_advanced_options_distribution.png)
 
-#### <a id='New-scan-Advanced-options-Distribution' href='#New-scan-Advanced-options-Distribution'>Distribution</a>
+#### <a name='New-scan-Advanced-options-Distribution' href='#New-scan-Advanced-options-Distribution'>Distribution</a>
 
-##### <a id='New-scan-Advanced-options-Distribution-Instance-count' href='#New-scan-Advanced-options-Distribution-Instance-count'>Instance count</a>
+##### <a name='New-scan-Advanced-options-Distribution-Instance-count' href='#New-scan-Advanced-options-Distribution-Instance-count'>Instance count</a>
 
 [![Instance count advanced options](images/scans/new_advanced_options_distribution_instance_count.png)](images/scans/new_advanced_options_distribution_instance_count.png)
 
@@ -77,12 +77,12 @@ your machine's resources (like CPU cores and network bandwidth) and thus result 
 However, high-performance distribution is still an **experimental** feature and can lead to
 stability issues and/or decreased scan coverage.
 
-##### <a id='New-scan-Advanced-options-Distribution-Type' href='#New-scan-Advanced-options-Distribution-Type'>Type</a>
+##### <a name='New-scan-Advanced-options-Distribution-Type' href='#New-scan-Advanced-options-Distribution-Type'>Type</a>
 
 Scan Types control how the Scan workload is to be distributed, with the default being the
 [Direct](#New-scan-Advanced-options-Type-Direct) one.
 
-###### <a id='New-scan-Advanced-options-Distribution-Type-Direct' href='#New-scan-Advanced-options-Distribution-Type-Direct'>Direct</a>
+###### <a name='New-scan-Advanced-options-Distribution-Type-Direct' href='#New-scan-Advanced-options-Distribution-Type-Direct'>Direct</a>
 
 [![Type advanced options](images/scans/new_advanced_options_distribution_type_direct.png)](images/scans/new_advanced_options_distribution_type_direct.png)
 
@@ -90,7 +90,7 @@ The Direct scan type tells the WebUI to spawn a scanner Instance on the machine 
 and use it to perform the scan. This is the **default** and simplest type as it doesn't need
 any assisting services to be available in order to perform a scan.
 
-###### <a id='New-scan-Advanced-options-Distribution-Type-Remote' href='#New-scan-Advanced-options-Distribution-Type-Remote'>Remote</a>
+###### <a name='New-scan-Advanced-options-Distribution-Type-Remote' href='#New-scan-Advanced-options-Distribution-Type-Remote'>Remote</a>
 
 _For this, you will need a [[Dispatcher | Dispatchers ]] to be available._
 
@@ -100,13 +100,13 @@ When specifying a Dispatcher, the scanner Instance will be provided by it and th
 from the machine on which the Dispatcher is running. This allows you to deploy Dispatchers on several
 machines and distribute the workload of many scans across them.
 
-<a id='New-scan-Advanced-options-Distribution-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance'>Load balance</a>
+<a name='New-scan-Advanced-options-Distribution-Type-Remote-Load-balance' href='#New-scan-Advanced-options-Distribution-Type-Remote-Load-balance'>Load balance</a>
 
 [![Remote load-balance Type advanced options](images/scans/new_advanced_options_distribution_type_remote_load_balance.png)](images/scans/new_advanced_options_distribution_type_remote_load_balance.png)
 
 This option will assign the Scan to the least burdened available Dispatcher automatically.
 
-###### <a id='New-scan-Advanced-options-Distribution-Type-Grid' href='#New-scan-Advanced-options-Distribution-Type-Grid'>Grid</a>
+###### <a name='New-scan-Advanced-options-Distribution-Type-Grid' href='#New-scan-Advanced-options-Distribution-Type-Grid'>Grid</a>
 
 _For this, you will need a grid of [[Dispatchers]] to be available._
 
@@ -120,13 +120,13 @@ As the highlighted text says:
 
 This results in automatic load-balancing of scans and their workload amongst a network of Dispatchers.
 
-#### <a id='New-scan-Advanced-options-Scheduling' href='#New-scan-Advanced-options-Scheduling'>Scheduling</a>
+#### <a name='New-scan-Advanced-options-Scheduling' href='#New-scan-Advanced-options-Scheduling'>Scheduling</a>
 
 The scheduling options allow you to configure a scan to be performed at a later time/date and its frequency.
 
 [![New scan advanced options](images/scans/new_advanced_options_scheduling.png)](images/scans/new_advanced_options_scheduling.png)
 
-##### <a id='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
+##### <a name='New-scan-Advanced-options-Scheduling-Start-at' href='#New-scan-Advanced-options-Scheduling-Start-at'>Start at</a>
 
 This option determines the start datetime of the scan and expects the value to be in the form of:
 
@@ -134,15 +134,15 @@ This option determines the start datetime of the scan and expects the value to b
 
 _Please pay special attention to the [[timezone | Settings]] of the system._
 
-##### <a id='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
+##### <a name='New-scan-Advanced-options-Scheduling-Recurring' href='#New-scan-Advanced-options-Scheduling-Recurring'>Recurring</a>
 
 The _Recurring_ options allow you to configure the frequency of the scan.
 
-###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Every' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
+###### <a name='New-scan-Advanced-options-Scheduling-Recurring-Every' href='#New-scan-Advanced-options-Scheduling-Recurring-Every'>Every</a>
 
 Allows for a simple way of setting the intervals between scans.
 
-###### <a id='New-scan-Advanced-options-Scheduling-Recurring-After' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
+###### <a name='New-scan-Advanced-options-Scheduling-Recurring-After' href='#New-scan-Advanced-options-Scheduling-Recurring-After'>After</a>
 
 Determines whether or not the specified interval should be applied to the finish-time of the previous scan or its start-time.
 
@@ -154,17 +154,17 @@ For example, if you wish for a scan to be performed every Monday at 6pm (and the
 
 _Please note, if a running scan's operation overlaps with its next scheduled occurrence, that occurrence will be skipped._
 
-###### <a id='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
+###### <a name='New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps' href='#New-scan-Advanced-options-Scheduling-Recurring-Revision-sitemaps'>Revision sitemaps</a>
 
 Allows you to use sitemaps of previous scan revisions to avoid a fresh crawl or use them as seeds to jump start the next one.
 
-## <a id='Index' href='#Index'>Index</a>
+## <a name='Index' href='#Index'>Index</a>
 
 [![Scans](images/scans/index.png)](images/scans/index.png)
 
 The index page of the scans section displays scans and groups which are available to you.
 
-### <a id='Index-Tables' href='#Index-Tables'>Tables</a>
+### <a name='Index-Tables' href='#Index-Tables'>Tables</a>
 
 [![Scan tables](images/scans/index_tables.png)](images/scans/index_tables.png)
 
@@ -185,7 +185,7 @@ The scan tables are categorized in tabs:
     It lists every scan running on the system which is not a member of the first
     2 categories.
 
-### <a id='Index-Groups' href='#Index-Groups'>Groups</a>
+### <a name='Index-Groups' href='#Index-Groups'>Groups</a>
 
 [![Scan groups](images/scans/index_groups.png)](images/scans/index_groups.png)
 
@@ -203,24 +203,24 @@ Like Scans, Groups are divided in 3 categories:
 * **Shared**
 * **Other's**
 
-#### <a id='Index-Groups-Filtering' href='#Index-Groups-Filtering'>Filtering</a>
+#### <a name='Index-Groups-Filtering' href='#Index-Groups-Filtering'>Filtering</a>
 
 [![Selected scan group](images/scans/index_group_show.png)](images/scans/index_group_show.png)
 
 Selecting a group filters which scans appear on the tables.
 
-## <a id='Schedule' href='#Schedule'>Schedule</a>
+## <a name='Schedule' href='#Schedule'>Schedule</a>
 
 The schedule screen allows you to see the scans which have been [scheduled](#New-scan-Advanced-options-Scheduling) for later and lets youedit their configuration.
 
-### <a id='Schedule-Table' href='#Schedule-Table'>Table</a>
+### <a name='Schedule-Table' href='#Schedule-Table'>Table</a>
 
 The schedule table lists scheduled scans and gives you information about when each scan will start and
 how frquently it will be performed, if it's a recurring one.
 
 [![Schedule table](images/scans/schedule_table.png)](images/scans/schedule_table.png)
 
-### <a id='Schedule-Details' href='#Schedule-Details'>Details</a>
+### <a name='Schedule-Details' href='#Schedule-Details'>Details</a>
 
 The scan screen will show you the time the scan is scheduled to start instead of the familiar progress
 information.
@@ -234,20 +234,20 @@ scheduled based on the configured interval (5 minutes in this case):
 
 [![Schedule table](images/scans/schedule_scan_details_revision_2.png)](images/scans/schedule_scan_details_revision_2.png)
 
-## <a id='Scan-details' href='#Scan-details'>Details</a>
+## <a name='Scan-details' href='#Scan-details'>Details</a>
 
-### <a id='Scan-details-Views' href='#Scan-details-Views'>Views</a>
+### <a name='Scan-details-Views' href='#Scan-details-Views'>Views</a>
 
 The view of the scan details/monitoring page can be adjusted (to a small extent) to show you the
 info you feel more comfortable with.
 
-#### <a id='Scan-details-Views-Default' href='#Scan-details-Views-Default'>Default</a>
+#### <a name='Scan-details-Views-Default' href='#Scan-details-Views-Default'>Default</a>
 
 [![Scan details](images/scans/show.png)](images/scans/show.png)
 
 The default view consists of scan controls, statistics and the issues table.
 
-#### <a id='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
+#### <a name='Scan-details-Views-With-comments' href='#Scan-details-Views-With-comments'>With comments</a>
 
 [![Scan details](images/scans/show_comments.png)](images/scans/show_comments.png)
 
@@ -256,7 +256,7 @@ Users can comment on scans which are accessible to them.
 However, comments are hidden by default and to change their visibility status you will need to
 use the relevant controls on the sidebar on the left.
 
-#### <a id='Scan-details-Views-Default-With-charts' href='#Scan-details-Views-Default-With-charts'>With charts</a>
+#### <a name='Scan-details-Views-Default-With-charts' href='#Scan-details-Views-Default-With-charts'>With charts</a>
 
 [![Scan details](images/scans/show_charts.png)](images/scans/show_charts.png)
 
@@ -264,7 +264,7 @@ Everybody likes charts but they take too much space away from data which are muc
 useful, thus, if you want to see some relatively pretty charts you will have to alter their
 visibility status (as with the comments above) using the controls on the left.
 
-### <a id='Scan-details-Issues' href='#Scan-details-Issues'>Issues</a>
+### <a name='Scan-details-Issues' href='#Scan-details-Issues'>Issues</a>
 
 [![Issues](images/issues/table.png)](images/issues/table.png)
 
@@ -294,12 +294,12 @@ review status of the issues it lists. As usual, the categories are presented as 
 * **Awaiting review** -- Issues which don't belong to any of the above categories
   (except for **All**).
 
-### <a id='Scan-details-Issues-Issue-details' href='#Scan-details-Issues-Issue-details'>Issue details</a>
+### <a name='Scan-details-Issues-Issue-details' href='#Scan-details-Issues-Issue-details'>Issue details</a>
 
 Issues can be overviewed, discussed, reviewed and have their history inspected; because of that, the
 issue display page is split into sections:
 
-#### <a id='Scan-details-Issues-Issue-details-Technical-details' href='#Scan-details-Issues-Issue-details-Technical-details'>Technical details</a>
+#### <a name='Scan-details-Issues-Issue-details-Technical-details' href='#Scan-details-Issues-Issue-details-Technical-details'>Technical details</a>
 
 This section shows exactly what its title suggests.
 
@@ -307,13 +307,13 @@ This section shows exactly what its title suggests.
 [![Issue details](images/issues/show_technical_details_2.png)](images/issues/show_technical_details_2.png)
 [![Issue details](images/issues/show_technical_details_3.png)](images/issues/show_technical_details_3.png)
 
-#### <a id='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
+#### <a name='Scan-details-Issues-Issue-details-Discussion' href='#Scan-details-Issues-Issue-details-Discussion'>Discussion</a>
 
 Like Scans, Issues can be discussed by allowing users to comment on them.
 
 [![Issue details](images/issues/show_discussion.png)](images/issues/show_discussion.png)
 
-#### <a id='Scan-details-Issues-Issue-details-Verification' href='#Scan-details-Issues-Issue-details-Verification'>Verification</a>
+#### <a name='Scan-details-Issues-Issue-details-Verification' href='#Scan-details-Issues-Issue-details-Verification'>Verification</a>
 
 This section shows the manual verification steps one followed to prove that the issue indeed exists.
 
@@ -321,7 +321,7 @@ _Only appears when the issue has been reviewed accordingly._
 
 [![Issue details](images/issues/show_verification.png)](images/issues/show_verification.png)
 
-#### <a id='Scan-details-Issues-Issue-details-Remediation' href='#Scan-details-Issues-Issue-details-Remediation'>Remediation</a>
+#### <a name='Scan-details-Issues-Issue-details-Remediation' href='#Scan-details-Issues-Issue-details-Remediation'>Remediation</a>
 
 This section shows the steps one should follow to fix the issue.
 
@@ -329,7 +329,7 @@ _Only appears when the issue has been reviewed accordingly._
 
 [![Issue details](images/issues/show_remediation.png)](images/issues/show_remediation.png)
 
-#### <a id='Scan-details-Issues-Issue-details-Review' href='#Scan-details-Issues-Issue-details-Review'>Review</a>
+#### <a name='Scan-details-Issues-Issue-details-Review' href='#Scan-details-Issues-Issue-details-Review'>Review</a>
 
 Allows for some basic review options like marking an issue as fixed, false positive, verified etc.
 
@@ -337,7 +337,7 @@ _This review status will be reflected in the Scan's issues table._
 
 [![Issue details](images/issues/show_review.png)](images/issues/show_review.png)
 
-##### <a id='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
+##### <a name='Scan-details-Issues-Issue-details-Review-Automatic' href='#Scan-details-Issues-Issue-details-Review-Automatic'>Automatic</a>
 
 When Arachni has reason to believe that an issue cannot be trusted, it will review it automatically
 as requiring manual verification and, if possible, will add a remark informing you as to why.
@@ -366,19 +366,19 @@ The untrusted issue is shown to be _pending verification_ because, as its remark
   indication that the logged issue is a false positive.
 
 
-#### <a id='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
+#### <a name='Scan-details-Issues-Issue-details-Timeline' href='#Scan-details-Issues-Issue-details-Timeline'>Timeline</a>
 
 Lists changes to the Issue's review status.
 
 [![Issue details](images/issues/show_timeline.png)](images/issues/show_timeline.png)
 
-## <a id='Revisions' href='#Revisions'>Revisions</a>
+## <a name='Revisions' href='#Revisions'>Revisions</a>
 
 Scan revisions are repeats of finished scans but they provide only new information, information
 which has not already been acquired by previous revisions (the first scan is considered
 the root revision).
 
-### <a id='Revisions-New' href='#Revisions-New'>New</a>
+### <a name='Revisions-New' href='#Revisions-New'>New</a>
 
 First of all, we need to have a finished scan (a _root_ revision) available which we're
 going to repeat, so let's for example say that we start a scan against a given version of
@@ -414,7 +414,7 @@ have changed and we can just use the sitemap of the previous scan and avoid a us
 
 [![New revision](images/scans/revison_new_1.png)](images/scans/revison_new_1.png)
 
-### <a id='Revisions-Details' href='#Revisions-Details'>Details</a>
+### <a name='Revisions-Details' href='#Revisions-Details'>Details</a>
 
 [![Revision 1 details](images/scans/revison_show_1.png)](images/scans/revison_show_1.png)
 
@@ -424,7 +424,7 @@ allowing you to see:
 * An _Overview_ of all revisions -- Issues from all revisions combined for easy review.
 * Issues of individual revisions.
 
-#### <a id='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
+#### <a name='Revisions-Details-Issues' href='#Revisions-Details-Issues'>Issues</a>
 
 As you can see from the above screenshot, this revision logged no issues; **however**, this
 does not mean that the webapp **has** no issues. As mentioned earlier, revisions only add
@@ -438,7 +438,7 @@ However, if an issue that appeared in a previous revision does not appear in a f
 issue will be automatically marked as _fixed_ and you will receive a relevant notification about
 it (and you'll also be able to see that in an Issue's timeline).
 
-##### <a id='Revisions-Details-Issues-Automatic-review' href='#Revisions-Details-Issues-Auotmatic-review'>Automatic review</a>
+##### <a name='Revisions-Details-Issues-Automatic-review' href='#Revisions-Details-Issues-Auotmatic-review'>Automatic review</a>
 
 As mentioned above, issues which don't appear on subsequent revisions will be automatically
 reviewed as _fixed_.
@@ -455,7 +455,7 @@ Now, again, no new issues have been logged but some of the previous issues have 
 [![Root revision fixed details](images/scans/revison_show_root_fixed.png)](images/scans/revison_show_root_fixed.png)
 
 
-### <a id='Revisions-Index' href='#Revisions-Index'>Index</a>
+### <a name='Revisions-Index' href='#Revisions-Index'>Index</a>
 
 [![Scan index revisions](images/scans/index_with_revisions.png)](images/scans/index_with_revisions.png)
 

@@ -11,7 +11,7 @@
 Dispatchers are servers whose only job is to provide Instances which you then configure
 and use to perform [[Scans]].
 
-## <a id="New" href="#New">New</a>
+## <a name="New" href="#New">New</a>
 
 Assuming you want to add a Dispatcher for a given department, you first need to log-in
 to their server and start a Dispatcher:
@@ -22,13 +22,13 @@ And then use that Dispatcher's info when creating one:
 
 [![Dispatcher new](images/dispatchers/new.png)](images/dispatchers/new.png)
 
-## <a id="Details" href="#Details">Details</a>
+## <a name="Details" href="#Details">Details</a>
 
 [![Dispatcher show](images/dispatchers/show.png)](images/dispatchers/show.png)
 
 Shows you basic information about the selected Dispatcher.
 
-## <a id="Index" href="#Index">Index</a>
+## <a name="Index" href="#Index">Index</a>
 
 [![Dispatcher index](images/dispatchers/index.png)](images/dispatchers/index.png)
 
@@ -48,26 +48,26 @@ facilitated by tabs:
 * **Other's**: Privileged tab, visible to administrators only, showing all Dispatchers which
   are neither yours nor shared with you.
 
-## <a id="Grid" href="#Grid">Grid</a>
+## <a name="Grid" href="#Grid">Grid</a>
 
 A Grid is comprised by many Dispatchers and can be used to load balance Scans by distributing
 the workload amongst many nodes.
 
 <em>(For more information, see the Framework wiki page on [Dispatchers](https://github.com/Arachni/arachni/wiki/RPC-server).)</em>
 
-### <a id="Grid-New" href="#Grid-New">New</a>
+### <a name="Grid-New" href="#Grid-New">New</a>
 
 Add _any_ of these Dispatchers to the web interface and all its neighbours will be pulled in as well.
 
 [![Dispatcher new grid](images/dispatchers/new_grid.png)](images/dispatchers/new_grid.png)
 
-### <a id="Grid-Details" href="#Grid-Details">Details</a>
+### <a name="Grid-Details" href="#Grid-Details">Details</a>
 
 [![Dispatcher show grid](images/dispatchers/show_grid.png)](images/dispatchers/show_grid.png)
 
 As you can see, the _Grid member?_ and _Neighbours_ information is different this time.
 
-### <a id="Grid-Index" href="#Grid-Index">Index</a>
+### <a name="Grid-Index" href="#Grid-Index">Index</a>
 
 [![Dispatcher index grid](images/dispatchers/index_grid.png)](images/dispatchers/index_grid.png)
 
