@@ -27,7 +27,7 @@ TestNG is a checking out framework inspired from JUnit and NUnit, but introduces
 
 visit tolls–set up new software
 installation window can be opened.click add button.
-In upload repository window –enter names as TestNG and URL http://beust.com/eclipse
+In upload repository window –enter names as TestNG 
 click ok.
 select TEstNG and click on subsequent. And again, click next next…after installing checking out, just restart Eclipse to mirror the adjustments.
 TestNG sample script
@@ -47,7 +47,7 @@ public void beforeClass() throws Exception
 {
 ss=new SeleniumServer();//Create an object
 ss.start();//start selenium server
-selenium=new DefaultSelenium("localhost", 4444, "*firefox", "http://"); //Pass arguments to selenium
+selenium=new DefaultSelenium("localhost", 4444, "*firefox"); //Pass arguments to selenium
 selenium.start();//srat selenium server
 }
 
