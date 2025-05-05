@@ -1,0 +1,1 @@
+arachni --scope-url=http://192.168.1.12 --report-save D:\labfiles\Reports\ArachniCMD.afr
